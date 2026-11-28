@@ -37,7 +37,7 @@ Open `index.html` in a modern browser (Chrome or Edge recommended), or use the l
 | [Development history](docs/history/DEVELOPMENT_HISTORY.md) | Consolidated technical record through 0.3.6 |
 | [Changelog](CHANGELOG.md) | Major changes and release history |
 | [Citation metadata](CITATION.cff) | Suggested software citation |
-| [Attribution and licensing](ATTRIBUTION.md) | Artwork credits and outstanding software-license decision |
+| [Attribution and licensing](ATTRIBUTION.md) | Artwork credits and license scope |
 
 ## Validation status
 
@@ -49,4 +49,6 @@ Jorge Ramírez-Franco · Department of Physiology, Universidad Complutense de Ma
 
 Part of the Electrophysiology Virtual Lab. Feedback and reproducible issue reports are welcome through the repository's Issues page.
 
-Images are obtained from [BioDraws.com](https://biodraws.com/). Adapted illustrations are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Software licensing is separate; see [ATTRIBUTION.md](ATTRIBUTION.md).
+## License
+
+Original project software and written documentation are released under the [MIT License](LICENSE). Project artwork, including original and adapted illustrations and their embedded SVG counterparts, is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Images are obtained from [BioDraws.com](https://biodraws.com/). Third-party materials retain their respective licenses. See [ATTRIBUTION.md](ATTRIBUTION.md) for the distinction between software and artwork, required credits, and modifications.
