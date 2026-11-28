@@ -1,0 +1,134 @@
+{
+  "checks": [
+    "All six NaV icons have complete crossing events in reference AP",
+    "Every fully open NaV icon shows a nonzero-opacity tracer throughout all reference AP open windows",
+    "144 background particles, 54:18 majority per compartment",
+    "Background visibly moves with time, stays in compartments and restores on backward seek",
+    "NaV crossings have correct sign and fit all fully open spans in sustained train",
+    "Sustained NaV windows receive coverage",
+    "No JS errors"
+  ],
+  "reference": [
+    {
+      "lane": 0,
+      "spans": [
+        [
+          14.1775,
+          14.21
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.1775,
+          "end": 14.21,
+          "lane": 0,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "lane": 1,
+      "spans": [
+        [
+          14.260000000000002,
+          14.355
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.260000000000002,
+          "end": 14.355,
+          "lane": 1,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "lane": 2,
+      "spans": [
+        [
+          14.1405,
+          14.16
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.1405,
+          "end": 14.16,
+          "lane": 2,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "lane": 3,
+      "spans": [
+        [
+          14.32,
+          14.76
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.32,
+          "end": 14.452,
+          "lane": 3,
+          "sign": -1
+        },
+        {
+          "start": 14.43,
+          "end": 14.562,
+          "lane": 3,
+          "sign": -1
+        },
+        {
+          "start": 14.54,
+          "end": 14.671999999999999,
+          "lane": 3,
+          "sign": -1
+        },
+        {
+          "start": 14.65,
+          "end": 14.76,
+          "lane": 3,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "lane": 4,
+      "spans": [
+        [
+          14.280000000000001,
+          14.485
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.280000000000001,
+          "end": 14.485,
+          "lane": 4,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "lane": 5,
+      "spans": [
+        [
+          14.218,
+          14.27
+        ]
+      ],
+      "events": [
+        {
+          "start": 14.218,
+          "end": 14.27,
+          "lane": 5,
+          "sign": -1
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,159 @@
+{
+  "checks": [
+    "Default single AP",
+    "Pair controls visible",
+    "Default two pulses and playback speed",
+    "Pair summary present",
+    "Short gap strong test lacks second peak",
+    "Intermediate weak fails strong succeeds",
+    "Long gap strong test succeeds",
+    "Same 1600 pA test fails early and succeeds later",
+    "Zero test amplitude yields single AP",
+    "Availability recovers",
+    "Spanish pair labels",
+    "Switch language preserves recording and cursor",
+    "Pending retains previous gap",
+    "Regenerate uses new gap",
+    "No page overflow 1600",
+    "No page overflow 800",
+    "No page overflow 390",
+    "No page overflow 320",
+    "Scientific playback controls paired recording",
+    "Original guided experiments unchanged",
+    "Pair controls hidden when leaving",
+    "No runtime errors"
+  ],
+  "protocols": [
+    {
+      "gap": 1.5,
+      "a": 4000,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ]
+      ],
+      "h": 0.02847159856611292
+    },
+    {
+      "gap": 5,
+      "a": 1200,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ]
+      ],
+      "h": 0.794500083837803
+    },
+    {
+      "gap": 5,
+      "a": 2000,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ],
+        [
+          19.535,
+          47.03637781885465
+        ]
+      ],
+      "h": 0.794500083837803
+    },
+    {
+      "gap": 100,
+      "a": 2000,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ],
+        [
+          113.57,
+          47.81695589798003
+        ]
+      ],
+      "h": 0.9994768718313217
+    },
+    {
+      "gap": 100,
+      "a": 1200,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ]
+      ],
+      "h": 0.9994768718313217
+    },
+    {
+      "gap": 5,
+      "a": 1600,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ]
+      ],
+      "h": 0.794500083837803
+    },
+    {
+      "gap": 100,
+      "a": 1600,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ],
+        [
+          120.135,
+          47.511607011562845
+        ]
+      ],
+      "h": 0.9994768718313217
+    },
+    {
+      "gap": 10,
+      "a": 0,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ]
+      ],
+      "h": 0.9855388301639899
+    },
+    {
+      "gap": 10,
+      "a": 2000,
+      "d": 1,
+      "peaks": [
+        [
+          11.77,
+          47.99518304554771
+        ],
+        [
+          24.465,
+          47.62482948499268
+        ]
+      ],
+      "h": 0.9855388301639899
+    }
+  ],
+  "original_counts": [
+    0,
+    0,
+    1,
+    13
+  ],
+  "errors": []
+}

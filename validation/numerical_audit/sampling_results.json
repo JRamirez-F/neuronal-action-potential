@@ -1,0 +1,14 @@
+[
+  {
+    "sample_ms": 0.01,
+    "voltage_error_mV": 0.09261697094923349,
+    "state_fraction_error": 0.0009527500334042815,
+    "current_error_uA_cm2": 1.79549723577054
+  },
+  {
+    "sample_ms": 0.005,
+    "voltage_error_mV": 0.03168031788249337,
+    "state_fraction_error": 0.0003252711812080089,
+    "current_error_uA_cm2": 0.5988274083709371
+  }
+]

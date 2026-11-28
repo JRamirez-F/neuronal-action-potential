@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "HTML loads without errors",
+    "All 12 halos off at rest",
+    "Glow only on fully open conformations",
+    "Na and delayed rectifier both glow during AP",
+    "Identical glow after backward seek",
+    "M-type opens and glows during sustained stimulation",
+    "No uncaught errors after glow checks"
+  ],
+  "errors": []
+}

@@ -1,0 +1,36 @@
+{
+  "checks": [
+    "English default",
+    "Spanish static UI",
+    "Recording and cursor preserved",
+    "Spanish live readouts",
+    "Spanish technical assumptions",
+    "Spanish experiment rest",
+    "Spanish experiment sub",
+    "Spanish experiment single",
+    "Spanish experiment train",
+    "Expected spike counts in Spanish",
+    "Spanish AP inspection",
+    "Spanish pending state",
+    "English restored while pending",
+    "Language change preserves running playback",
+    "Spanish no page overflow 1600",
+    "Spanish stable molecular height 1600",
+    "Spanish no page overflow 1200",
+    "Spanish stable molecular height 1200",
+    "Spanish no page overflow 800",
+    "Spanish stable molecular height 800",
+    "Spanish no page overflow 390",
+    "Spanish stable molecular height 390",
+    "Spanish no page overflow 320",
+    "Spanish stable molecular height 320",
+    "No runtime errors"
+  ],
+  "counts": {
+    "rest": 0,
+    "sub": 0,
+    "single": 1,
+    "train": 13
+  },
+  "errors": []
+}

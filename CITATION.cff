@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this release and its underlying neuronal model (Pospischil et al., 2008)."
+title: "Neuronal Action Potential Simulator"
+type: software
+authors:
+  - family-names: Ramírez-Franco
+    given-names: Jorge
+    affiliation: Universidad Complutense de Madrid
+version: "0.3.6"
+date-released: 2026-11-28
+repository-code: "https://github.com/JRamirez-F/neuronal-action-potential"
+abstract: "An interactive conductance-based educational simulator of neuronal excitability, part of the Electrophysiology Virtual Lab."
+keywords:
+  - electrophysiology
+  - action potential
+  - physiology education
+  - Hodgkin-Huxley

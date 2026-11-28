@@ -1,0 +1,183 @@
+{
+  "checks": [
+    "Expanded viewport with unchanged original protein scale",
+    "Current-driven tracers exist at rest in both passive channels",
+    "Correct signed passive directions at rest",
+    "Common monotone display rate, zero at zero current",
+    "Reservoir cues: extracellular Na and intracellular K predominate",
+    "All event arrays ordered and finite",
+    "Brief recording has NaV and Kd events",
+    "All gated event intervals fit fully open spans",
+    "No visible gated tracers in closed/inactivated pores and all directions match current across 100 AP frames",
+    "Both fast sodium and delayed rectifier particles visible during AP",
+    "Exact deterministic backward seek",
+    "Paused tracer positions freeze",
+    "Toggle hides tracers without hiding pump particles",
+    "Toggle restores same deterministic positions",
+    "M-type current generates events during sustained firing",
+    "Numerical readouts unchanged for all six currents",
+    "No uncaught JavaScript errors"
+  ],
+  "brief_events": [
+    {
+      "family": "nav",
+      "count": 9,
+      "first": [
+        {
+          "start": 14.1405,
+          "end": 14.16,
+          "lane": 2,
+          "sign": -1
+        },
+        {
+          "start": 14.1775,
+          "end": 14.21,
+          "lane": 0,
+          "sign": -1
+        },
+        {
+          "start": 14.218,
+          "end": 14.27,
+          "lane": 5,
+          "sign": -1
+        },
+        {
+          "start": 14.260000000000002,
+          "end": 14.355,
+          "lane": 1,
+          "sign": -1
+        },
+        {
+          "start": 14.280000000000001,
+          "end": 14.485,
+          "lane": 4,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "family": "kd",
+      "count": 12,
+      "first": [
+        {
+          "start": 14.525,
+          "end": 15.075000000000001,
+          "lane": 1,
+          "sign": 1
+        },
+        {
+          "start": 14.635,
+          "end": 15.185,
+          "lane": 1,
+          "sign": 1
+        },
+        {
+          "start": 14.735,
+          "end": 15.285,
+          "lane": 1,
+          "sign": 1
+        },
+        {
+          "start": 14.84,
+          "end": 15.39,
+          "lane": 3,
+          "sign": 1
+        },
+        {
+          "start": 14.940000000000001,
+          "end": 15.490000000000002,
+          "lane": 1,
+          "sign": 1
+        }
+      ]
+    },
+    {
+      "family": "m",
+      "count": 0,
+      "first": []
+    },
+    {
+      "family": "naLeak",
+      "count": 168,
+      "first": [
+        {
+          "start": -1.7368492596606875,
+          "end": 0.4631507403393127,
+          "lane": 0,
+          "sign": -1
+        },
+        {
+          "start": -1.247595947080212,
+          "end": 0.9524040529197881,
+          "lane": 0,
+          "sign": -1
+        },
+        {
+          "start": -0.7583426344997368,
+          "end": 1.4416573655002634,
+          "lane": 0,
+          "sign": -1
+        },
+        {
+          "start": -0.26908932191926144,
+          "end": 1.9309106780807388,
+          "lane": 0,
+          "sign": -1
+        },
+        {
+          "start": 0.225,
+          "end": 2.4250000000000003,
+          "lane": 0,
+          "sign": -1
+        }
+      ]
+    },
+    {
+      "family": "kLeak",
+      "count": 119,
+      "first": [
+        {
+          "start": -1.6354962281062173,
+          "end": 0.5645037718937829,
+          "lane": 0,
+          "sign": 1
+        },
+        {
+          "start": -0.9941251582606419,
+          "end": 1.2058748417393583,
+          "lane": 1,
+          "sign": 1
+        },
+        {
+          "start": -0.3527540884150665,
+          "end": 1.8472459115849338,
+          "lane": 0,
+          "sign": 1
+        },
+        {
+          "start": 0.29,
+          "end": 2.49,
+          "lane": 1,
+          "sign": 1
+        },
+        {
+          "start": 0.93,
+          "end": 3.1300000000000003,
+          "lane": 0,
+          "sign": 1
+        }
+      ]
+    }
+  ],
+  "best_frames": {
+    "nav": [
+      3,
+      14.325000000000001
+    ],
+    "kd": [
+      6,
+      15.05
+    ]
+  },
+  "errors": []
+}

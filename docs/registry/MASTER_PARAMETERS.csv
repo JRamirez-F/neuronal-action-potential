@@ -1,0 +1,169 @@
+﻿id,category,EDU_value,unit,RAT_value,sPY_value,source,location,status,notes
+profile.diameter,published,61.4,um,61.4,96,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,"Effective cylinder, not anatomical AIS"
+profile.length,published,61.4,um,61.4,96,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,"Effective cylinder, not anatomical AIS"
+profile.cm,published,1.0,uF/cm2,1.0,1.0,R01 p428 sec 2.1; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.gl,published,0.0205,mS/cm2,0.0205,0.1,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.el,published,-70.3,mV,-70.3,-70,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.gna,published,56.0,mS/cm2,56.0,50,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.ena,published,50.0,mV,50.0,50.0,R01 p429 sec 2.2.1; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.gkd,published,6.0,mS/cm2,6.0,5,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.ek,published,-90.0,mV,-90.0,-100,R01 p429 sec 2.2.1; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.gm,published,0.075,mS/cm2,0.075,0.07,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+profile.vt,calibration,-66.5,mV,-56.2,-55,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,project calibrated,"EDU shift -10.3 mV; threshold is measured, not imposed"
+profile.tau_max,published,608.0,ms,608.0,1000,R01 p433 Fig 2a; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,"Scale parameter, not literal maximum tau"
+profile.temperature,published,36.0,degC,36.0,36.0,R01 p429 sec 2.2; R02 mechanisms; sPY: R02 template (temperature from mechanisms),model.py Params / EDU / FERRET,source checked,
+kinetics.m.alpha.prefactor,published kinetic coefficient,0.32,1/(ms*mV),0.32,0.32,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.m.alpha.offset,published kinetic coefficient,13,mV,13,13,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.m.alpha.scale,published kinetic coefficient,4,mV,4,4,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.m.beta.prefactor,published kinetic coefficient,0.28,1/(ms*mV),0.28,0.28,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.m.beta.offset,published kinetic coefficient,40,mV,40,40,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.m.beta.scale,published kinetic coefficient,5,mV,5,5,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.alpha.prefactor,published kinetic coefficient,0.128,1/ms,0.128,0.128,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.alpha.offset,published kinetic coefficient,17,mV,17,17,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.alpha.scale,published kinetic coefficient,18,mV,18,18,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.beta.prefactor,published kinetic coefficient,4,1/ms,4,4,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.beta.offset,published kinetic coefficient,40,mV,40,40,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.h.beta.scale,published kinetic coefficient,5,mV,5,5,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.alpha.prefactor,published kinetic coefficient,0.032,1/(ms*mV),0.032,0.032,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.alpha.offset,published kinetic coefficient,15,mV,15,15,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.alpha.scale,published kinetic coefficient,5,mV,5,5,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.beta.prefactor,published kinetic coefficient,0.5,1/ms,0.5,0.5,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.beta.offset,published kinetic coefficient,10,mV,10,10,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.n.beta.scale,published kinetic coefficient,40,mV,40,40,R01 p429 sec 2.2.1; R02 HH_traub.mod,model.py kinetics,source checked,See signed formulas in MASTER_AUDIT.md
+kinetics.p.midpoint,published kinetic coefficient,-35,mV,-35,-35,R01 sec 2.2.2,model.py kinetics / currents,source checked,
+kinetics.p.inf_slope,published kinetic coefficient,10,mV,10,10,R01 sec 2.2.2,model.py kinetics / currents,source checked,
+kinetics.p.tau_slope,published kinetic coefficient,20,mV,20,20,R01 sec 2.2.2,model.py kinetics / currents,source checked,
+kinetics.p.tau_positive_exp_factor,published kinetic coefficient,3.3,1,3.3,3.3,R01 sec 2.2.2,model.py kinetics / currents,source checked,
+kinetics.Na_m_power,published kinetic coefficient,3,1,3,3,R01 sec 2.2.1,model.py kinetics / currents,source checked,
+kinetics.Na_h_power,published kinetic coefficient,1,1,1,1,R01 sec 2.2.1,model.py kinetics / currents,source checked,
+kinetics.Kd_n_power,published kinetic coefficient,4,1,4,4,R01 sec 2.2.1,model.py kinetics / currents,source checked,
+kinetics.M_p_power,published kinetic coefficient,1,1,1,1,R01 sec 2.2.2,model.py kinetics / currents,source checked,
+kinetics.Q10_fast,published kinetic coefficient,3,1,3,3,R02 HH_traub.mod,model.py kinetics / currents,source checked,Temperature scaling assumed by original code; EDU fixed at 36 C
+kinetics.Q10_M,published kinetic coefficient,2.3,1,2.3,2.3,R02 IM_cortex.mod,model.py kinetics / currents,source checked,Temperature scaling assumed by original code; EDU fixed at 36 C
+kinetics.Q10_reference_temperature,published kinetic coefficient,36,degC,36,36,R02 mechanisms,model.py kinetics / currents,source checked,Temperature scaling assumed by original code; EDU fixed at 36 C
+kinetics.Q10_temperature_increment,published kinetic coefficient,10,degC,10,10,R02 mechanisms,model.py kinetics / currents,source checked,Temperature scaling assumed by original code; EDU fixed at 36 C
+derived.area,derived,0.00011843678640327375,cm2,,,project algebra / R01,model.py or analytical audit,verified,pi*d*L*1e-8; lateral area
+derived.capacitance,derived,118.43678640327374,pF,,,project algebra / R01,model.py or analytical audit,verified,cm*area*1e6
+derived.rest,derived,-71.88326710541816,mV,,,project algebra / R01,model.py or analytical audit,verified,root of total ionic current with steady-state gates
+derived.tau_p_actual_max,derived,167.34649229920683,ms,,,project algebra / R01,model.py or analytical audit,verified,tau_max/(2 sqrt(3.3)) at 36 C
+derived.tau_p_max_voltage,derived,-46.939224684724344,mV,,,project algebra / R01,model.py or analytical audit,verified,-35-10 ln(3.3)
+derived.passive_leak_tau,derived,48.78048780487805,ms,,,project algebra / R01,model.py or analytical audit,verified,"cm/gl, NOT active membrane time constant"
+pump.rest_mV,derived equivalent profile,-71.88326710541816,mV,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.passive_gNa,derived equivalent profile,0.0028846428571428578,mS/cm2,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.passive_gK,derived equivalent profile,0.017615357142857144,mS/cm2,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.pump_gNa,derived equivalent profile,0.004066383309298722,mS/cm2,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.pump_gK,derived equivalent profile,0.01643361669070128,mS/cm2,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.pump_current_density,derived equivalent profile,0.165443663301821,uA/cm2,,,Step 4 derivation,resting_conductances.py derive,verified,Not independently fitted; fixed reversals
+pump.pump_total_pA,derived / physical constant,19.594615812252915,pA,,,R03 / R06 / Step 4,resting_conductances.py,verified,
+pump.pump_cycles_per_second_whole_compartment,derived / physical constant,122299972.40694451,1/s,,,R03 / R06 / Step 4,resting_conductances.py,verified,"Whole model compartment, not individual pump turnover"
+pump.Na_per_cycle,derived / physical constant,3,ions,,,R03 / R06 / Step 4,resting_conductances.py,verified,
+pump.K_per_cycle,derived / physical constant,2,ions,,,R03 / R06 / Step 4,resting_conductances.py,verified,
+pump.Faraday,derived / physical constant,96485.33212,C/mol,,,R03 / R06 / Step 4,resting_conductances.py,verified,
+pump.Avogadro,derived / physical constant,6.02214076e+23,1/mol,,,R03 / R06 / Step 4,resting_conductances.py,verified,
+numerics.area_conversion,implementation choice,1e-08,cm2/um2,,,project implementation,model.py / validation.py,documented,lengths in um
+numerics.pA_to_uA,implementation choice,1e-06,uA/pA,,,project implementation,model.py / validation.py,documented,convert injected total current before dividing by area
+numerics.uF_to_pF,implementation choice,1000000.0,pF/uF,,,project implementation,model.py / validation.py,documented,capacitance
+numerics.root_lower,implementation choice,-100,mV,,,project implementation,model.py / validation.py,documented,rest bracket
+numerics.root_upper,implementation choice,-65,mV,,,project implementation,model.py / validation.py,documented,rest bracket; revisit for new profiles
+numerics.vtrap_epsilon,implementation choice,1e-06,1,,,project implementation,model.py / validation.py,documented,Taylor switch
+numerics.vtrap_linear,implementation choice,-0.5,1,,,project implementation,model.py / validation.py,documented,Taylor coefficient
+numerics.vtrap_quadratic,implementation choice,0.08333333333333333,1,,,project implementation,model.py / validation.py,documented,Taylor coefficient
+numerics.rtol,implementation choice,1e-09,1,,,project implementation,model.py / validation.py,documented,DOP853
+numerics.atol,implementation choice,1e-11,state units,,,project implementation,model.py / validation.py,documented,scalar tolerance for V and gates
+numerics.sample_default,implementation choice,0.01,ms,,,project implementation,model.py / validation.py,documented,output spacing
+numerics.max_step_default,implementation choice,0.05,ms,,,project implementation,model.py / validation.py,documented,adaptive step cap
+numerics.default_end,implementation choice,80,ms,,,project implementation,model.py / validation.py,documented,simulation default
+numerics.threshold_slope,implementation choice,10,mV/ms,,,project implementation,model.py / validation.py,documented,operational; last rising crossing before peak
+numerics.spike_peak_min,implementation choice,0,mV,,,project implementation,model.py / validation.py,documented,"local peak rule, not voltage trigger"
+numerics.halfwidth_fraction,implementation choice,0.5,1,,,project implementation,model.py / validation.py,documented,threshold-to-peak halfway
+numerics.rest_check_tolerance,implementation choice,1e-08,mixed state units/ms,,,project implementation,model.py / validation.py,documented,validation.py
+numerics.state_sum_tolerance,implementation choice,1e-12,1,,,project implementation,model.py / validation.py,documented,validation.py
+protocol.step1.durations_ms,protocol setting,"[0.25, 0.5, 1, 2, 3, 5, 10, 20, 50, 100, 200, 500]",see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.post_ms,protocol setting,60.0,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.current_tolerance_pA,protocol setting,0.25,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.max_step_ms,protocol setting,2.0,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.rtol,protocol setting,1e-09,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.atol,protocol setting,1e-11,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.method,protocol setting,DOP853,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.spike_detection,protocol setting,first upward 0 mV crossing during pulse or post-pulse window,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.initial_state,protocol setting,steady equilibrium,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.chronaxie_duration_tolerance_ms,protocol setting,0.001,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.refined_max_step_ms,protocol setting,0.5,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step1.refined_post_ms,protocol setting,120,see key / protocol,,,Step 1 accepted protocol,strength_duration_results.json,documented,Not a biophysical parameter
+protocol.step2.first_start_ms,protocol setting,2.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.pulse_width_ms,protocol setting,1.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.first_current_pA,protocol setting,2000.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.delay_reference,protocol setting,"first AP peak, conditioning pulse alone",see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.delays_ms,protocol setting,"[0.25, 0.5, 0.75, 1.0, 1.25, 1.5, 2.0, 2.5, 3.0, 4.0, 5.0, 7.5, 10.0, 20.0, 50.0, 100.0, 200.0, 500.0]",see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.scan_pA,protocol setting,"[0.0, 500.0, 1000.0, 1500.0, 2000.0, 3000.0, 4000.0]",see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.educational_test_pA,protocol setting,2000.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.post_ms,protocol setting,60.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.sample_ms,protocol setting,0.02,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.max_step_ms,protocol setting,2.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.method,protocol setting,DOP853,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.rtol,protocol setting,1e-09,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.atol,protocol setting,1e-11,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.bracket_tolerance_pA,protocol setting,1.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.trough_mV,protocol setting,-40.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.cross_mV,protocol setting,0.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.criterion,protocol setting,distinct upward 0 mV crossing after trough <= -40 mV since first peak; inward Na current exceeds applied current density at crossing,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.refined_max_step_ms,protocol setting,0.5,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.refined_sample_ms,protocol setting,0.01,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step2.refined_post_ms,protocol setting,120.0,see key / protocol,,,Step 2 accepted protocol,refractory_results.json,documented,Not a biophysical parameter
+protocol.step3.start_ms,protocol setting,10.0,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.pulse_ms,protocol setting,1000.0,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.post_ms,protocol setting,500.0,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.currents_pA,protocol setting,"[0, 10, 20, 30, 50, 75, 100, 150, 200, 300, 500, 1000, 2000]",see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.method,protocol setting,DOP853,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.rtol,protocol setting,1e-09,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.atol,protocol setting,1e-11,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.sample_ms,protocol setting,0.05,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.max_step_ms,protocol setting,0.5,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.refined_sample_ms,protocol setting,0.025,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.refined_max_step_ms,protocol setting,0.25,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.spike_detection,protocol setting,positive local peak after a new upward 0 mV crossing; count peaks within pulse,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.early_frequency,protocol setting,1000/first ISI,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.late_frequency,protocol setting,1000/mean last 3 complete ISIs; >=4 APs,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.adaptation,protocol setting,100*(1-late/early),see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.late_window,protocol setting,spikes in last 500 ms / 0.5 s,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.ahp,protocol setting,minimum V in 500 ms after stimulus offset relative to own rest,see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step3.single_AP_AHP_protocol,protocol setting,"5 ms pulse at 10 ms; end 500 ms, dt .02 ms, max step .2 ms",see key / protocol,,,Step 3 accepted protocol,repetitive_firing_results.json,documented,Not a biophysical parameter
+protocol.step4.dt_ms,protocol setting,0.02,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.max_step_ms,protocol setting,0.1,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.rtol,protocol setting,1e-09,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.atol,protocol setting,1e-11,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.method,protocol setting,DOP853,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.protocols,protocol setting,"[[""rest"", [], 100], [""subthreshold"", [[10, 15, 200]], 100], [""single_AP"", [[10, 15, 500]], 500], [""paired"", [[2, 3, 2000], [5.77, 6.77, 2000]], 80], [""train"", [[10, 1010, 100]], 1510]]",see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.voltage_acceptance_mV,protocol setting,0.001,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.algebraic_and_balance_acceptance_uA_cm2,protocol setting,1e-10,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.voltage_grid_mV,protocol setting,"[-100, 60, 0.1]",see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.step4.spike_detection,protocol setting,model.features: positive local maxima,see key / protocol,,,Step 4 accepted protocol,resting_conductances_results.json,documented,Not a biophysical parameter
+protocol.model01.comparison_pulses_pA,protocol / UI decision,"[500, 700, 2000, 200, 300, 400, 500, 700]",see key,,,project,accepted design / scripts,documented,
+protocol.model01.pulse_start_ms,protocol / UI decision,10,see key,,,project,accepted design / scripts,documented,
+protocol.model01.pulse_end_ms,protocol / UI decision,15,see key,,,project,accepted design / scripts,documented,
+protocol.model01.end_ms,protocol / UI decision,65,see key,,,project,accepted design / scripts,documented,
+protocol.model01.convergence_dt_ms,protocol / UI decision,"[0.02, 0.01, 0.005]",see key,,,project,accepted design / scripts,documented,
+protocol.model01.max_step_multiplier,protocol / UI decision,2,see key,,,project,accepted design / scripts,documented,
+protocol.model01.Rin_pulse_pA,protocol / UI decision,-5,see key,,,project,accepted design / scripts,documented,
+protocol.model01.Rin_pulse_ms,protocol / UI decision,"[10, 510]",see key,,,project,accepted design / scripts,documented,
+protocol.model01.Rin_sample_ms,protocol / UI decision,0.1,see key,,,project,accepted design / scripts,documented,
+protocol.model01.Rin_max_step_ms,protocol / UI decision,0.5,see key,,,project,accepted design / scripts,documented,
+protocol.model01.recovery_end_ms,protocol / UI decision,500,see key,,,project,accepted design / scripts,documented,
+protocol.model01.recovery_dt_ms,protocol / UI decision,0.02,see key,,,project,accepted design / scripts,documented,
+protocol.model01.recovery_max_step_ms,protocol / UI decision,0.04,see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step1_initial_bracket_pA,protocol / UI decision,"[0, 500]",see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step1_bracket_limit_pA,protocol / UI decision,64000,see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step1_chronaxie_initial_bracket_ms,protocol / UI decision,"[0.01, 500]",see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step2_conditioning_recovery_end_ms,protocol / UI decision,510,see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step2_peak_search_ms,protocol / UI decision,"[3, 12]",see key,,,project,accepted design / scripts,documented,
+protocol.supplementary_search.step2_peak_search_sample_ms,protocol / UI decision,0.001,see key,,,project,accepted design / scripts,documented,
+protocol.educational.brief_current_pA,protocol / UI decision,"[0, 2000]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.brief_duration_ms,protocol / UI decision,"[0.5, 50]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.brief_default,protocol / UI decision,"[500, 5]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.sustained_current_pA,protocol / UI decision,"[0, 300]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.sustained_duration_ms,protocol / UI decision,"[50, 1000]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.sustained_default,protocol / UI decision,"[100, 500]",see key,,,project,accepted design / scripts,documented,
+protocol.educational.threshold_reference_mV,protocol / UI decision,-55,see key,,,project,accepted design / scripts,documented,
+protocol.educational.single_spike_slowdown,protocol / UI decision,1000,see key,,,project,accepted design / scripts,documented,
+protocol.educational.train_playback,protocol / UI decision,TBD; overview and selected spike inspection,see key,,,project,accepted design / scripts,documented,
+protocol.educational.particle_density,protocol / UI decision,"visual nonlinear scaling TBD, not quantitative",see key,,,project,accepted design / scripts,documented,

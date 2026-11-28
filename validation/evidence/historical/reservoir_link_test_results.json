@@ -1,0 +1,46 @@
+{
+  "checks": [
+    "Engine file byte-identical to revision 2",
+    "Both K leak icons share exactly the previous family-wide tracer schedule",
+    "Two leak lanes actually used at rest",
+    "Both K icons and unchanged total conductance/readout",
+    "All reference NaV crossings have source recruitment",
+    "Both passive species and Kd have recruited particles",
+    "No source reused before its previous visual cycle completes; correct species and origin",
+    "Approach and exit trajectories are continuous and do not cross the membrane themselves",
+    "Recruitment exactly reproducible on seeking",
+    "Recruitment freezes on pause",
+    "Independent toggle returns all background symbols to ordinary drift",
+    "Toggle restores recruitment without changing tracer schedule",
+    "Sustained stimulation also recruits ions without overlapping source reservations",
+    "No browser runtime errors"
+  ],
+  "reference_link_stats": [
+    {
+      "family": "nav",
+      "total": 9,
+      "linked": 9
+    },
+    {
+      "family": "kd",
+      "total": 12,
+      "linked": 12
+    },
+    {
+      "family": "m",
+      "total": 0,
+      "linked": 0
+    },
+    {
+      "family": "naLeak",
+      "total": 168,
+      "linked": 147
+    },
+    {
+      "family": "kLeak",
+      "total": 119,
+      "linked": 119
+    }
+  ],
+  "errors": []
+}

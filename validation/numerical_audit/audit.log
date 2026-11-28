@@ -1,0 +1,64 @@
+PASS | Integrity | embedded engine matches module | {"engine_sha256":"eed03f84a56c85dcd72250bfd2354f98bb3f7b143095627301d3b685f950a35a"}
+PASS | Profiles | RAT | {"mismatches":[],"rest_error":0}
+PASS | Profiles | EDU | {"mismatches":[],"rest_error":0}
+PASS | Profiles | FERRET | {"mismatches":[],"rest_error":1.4210854715202004e-14}
+PASS | Kinetics | Python fixture, three profiles and temperatures | {"points":1467,"max_inf_error":2.220446049250313e-16,"max_tau_error_ms":1.1368683772161603e-13}
+PASS | AP features | Rat RS, Fig. 2a, 500 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":1.2363443602225743e-12}}
+PASS | AP features | Rat RS, Fig. 2a, 700 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":4.4597458526141054e-7,"threshold_mV":3.902371759068046e-10,"threshold_time_ms":3.411670945752121e-11,"peak_mV":4.4597458526141054e-7,"peak_time_ms":0,"amplitude_mV":4.4558434808550373e-7,"halfwidth_ms":3.7732412749846844e-9,"max_upstroke_mV_ms":0.000022095949589129305,"max_downstroke_mV_ms":1.6020267423755286e-7,"trough_mV":1.721872422422166e-9,"ahp_from_rest_mV":1.721872422422166e-9}}
+PASS | AP features | ModelDB sPY template, 2000 pA | {"errors":{"rest_mV":1.4210854715202004e-14,"spikes":0,"max_mV":3.4459853281987307e-7,"threshold_mV":2.1806556560477475e-10,"threshold_time_ms":1.91562321560923e-11,"peak_mV":3.4459853281987307e-7,"peak_time_ms":0,"amplitude_mV":3.443804672542683e-7,"halfwidth_ms":2.8623681203043816e-9,"max_upstroke_mV_ms":0.00002166534488878824,"max_downstroke_mV_ms":1.5399707820051844e-7,"trough_mV":3.8600944662903203e-10,"ahp_from_rest_mV":3.8602365748374723e-10}}
+PASS | AP features | Educational candidate, 200 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":3.552713678800501e-14}}
+PASS | AP features | Educational candidate, 300 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":6.014516600316711e-7,"threshold_mV":6.558309451065725e-11,"threshold_time_ms":5.737632591262809e-12,"peak_mV":6.014516600316711e-7,"peak_time_ms":0,"amplitude_mV":6.013860627263057e-7,"halfwidth_ms":4.679126419659951e-9,"max_upstroke_mV_ms":0.000040188324192058644,"max_downstroke_mV_ms":1.9161112163601501e-7,"trough_mV":4.510667395152268e-9,"ahp_from_rest_mV":4.510667395152268e-9}}
+PASS | AP features | Educational candidate, 400 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":6.166274957308815e-7,"threshold_mV":8.821388064461644e-11,"threshold_time_ms":7.393197165583842e-12,"peak_mV":6.166274957308815e-7,"peak_time_ms":0,"amplitude_mV":6.165392818502369e-7,"halfwidth_ms":5.038263140022536e-9,"max_upstroke_mV_ms":0.00004667000257541076,"max_downstroke_mV_ms":1.8135432355848025e-7,"trough_mV":5.521670232155884e-9,"ahp_from_rest_mV":5.521670232155884e-9}}
+PASS | AP features | Educational candidate, 500 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":6.169078758944124e-7,"threshold_mV":2.0730084315800923e-10,"threshold_time_ms":1.794298043478193e-11,"peak_mV":6.169078758944124e-7,"peak_time_ms":0,"amplitude_mV":6.167005750512544e-7,"halfwidth_ms":4.7217518783782e-9,"max_upstroke_mV_ms":0.000041369716541339585,"max_downstroke_mV_ms":1.8140988800041669e-7,"trough_mV":4.197346470391494e-9,"ahp_from_rest_mV":4.197346470391494e-9}}
+PASS | AP features | Educational candidate, 700 pA | {"errors":{"rest_mV":0,"spikes":0,"max_mV":5.661599402628781e-7,"threshold_mV":1.234496949109598e-10,"threshold_time_ms":1.0858869359253731e-11,"peak_mV":5.661599402628781e-7,"peak_time_ms":0,"amplitude_mV":5.660364905679671e-7,"halfwidth_ms":4.851310464459857e-9,"max_upstroke_mV_ms":0.00003814234503352054,"max_downstroke_mV_ms":2.364696172207914e-7,"trough_mV":8.9396934299657e-9,"ahp_from_rest_mV":8.9396934299657e-9}}
+PASS | Geometry | capacitance and input resistance | {"capacitance_pF":118.43678640327374,"rin_MOhm":341.205621023812}
+PASS | Strength-duration | 0.25 ms | {"lo_pA":4485.095703125,"hi_pA":4486.33984375,"lo_fires":false,"hi_fires":true,"reference_pA":4485.7177734375}
+PASS | Strength-duration | 0.5 ms | {"lo_pA":2245.837890625,"hi_pA":2247.08203125,"lo_fires":false,"hi_fires":true,"reference_pA":2246.4599609375}
+PASS | Strength-duration | 1 ms | {"lo_pA":1126.453125,"hi_pA":1127.697265625,"lo_fires":false,"hi_fires":true,"reference_pA":1127.0751953125}
+PASS | Strength-duration | 2 ms | {"lo_pA":566.8828125,"hi_pA":568.126953125,"lo_fires":false,"hi_fires":true,"reference_pA":567.5048828125}
+PASS | Strength-duration | 3 ms | {"lo_pA":380.603515625,"hi_pA":381.84765625,"lo_fires":false,"hi_fires":true,"reference_pA":381.2255859375}
+PASS | Strength-duration | 5 ms | {"lo_pA":231.43359375,"hi_pA":232.677734375,"lo_fires":false,"hi_fires":true,"reference_pA":232.0556640625}
+PASS | Strength-duration | 10 ms | {"lo_pA":119.6171875,"hi_pA":120.861328125,"lo_fires":false,"hi_fires":true,"reference_pA":120.2392578125}
+PASS | Strength-duration | 20 ms | {"lo_pA":63.953125,"hi_pA":65.197265625,"lo_fires":false,"hi_fires":true,"reference_pA":64.5751953125}
+PASS | Strength-duration | 50 ms | {"lo_pA":30.994140625,"hi_pA":32.23828125,"lo_fires":false,"hi_fires":true,"reference_pA":31.6162109375}
+PASS | Strength-duration | 100 ms | {"lo_pA":20.740234375,"hi_pA":21.984375,"lo_fires":false,"hi_fires":true,"reference_pA":21.3623046875}
+PASS | Strength-duration | 200 ms | {"lo_pA":16.58984375,"hi_pA":17.833984375,"lo_fires":false,"hi_fires":true,"reference_pA":17.2119140625}
+PASS | Strength-duration | 500 ms | {"lo_pA":15.857421875,"hi_pA":17.1015625,"lo_fires":false,"hi_fires":true,"reference_pA":16.4794921875}
+PASS | Strength-duration | chronaxie bracket ±0.05 ms | {"target_pA":32.958984375,"reference_ms":46.91314898490906}
+PASS | Refractory | conditioning AP peak | {"actual_ms":3.77,"reference_ms":3.77}
+PASS | Refractory | resting 1 ms threshold bracket | {"lo_pA":1125.953125,"hi_pA":1128.9296875}
+PASS | Refractory | 0.25 ms | {"scan_pA":[0,500,1000,1500,2000,3000,4000],"detected":[false,false,false,false,false,false,false],"at2000":false,"expected_at2000":false}
+PASS | Refractory | 0.5 ms | {"scan_pA":[0,500,1000,1500,2000,3000,4000],"detected":[false,false,false,false,false,false,false],"at2000":false,"expected_at2000":false}
+PASS | Refractory | 0.75 ms | {"scan_pA":[0,500,1000,1500,2000,3000,4000],"detected":[false,false,false,false,false,false,false],"at2000":false,"expected_at2000":false}
+PASS | Refractory | 1 ms | {"scan_pA":[0,500,1000,1500,2000,3000,4000],"detected":[false,false,false,false,false,false,false],"at2000":false,"expected_at2000":false}
+PASS | Refractory | 1.25 ms | {"lo_pA":2722.6328125,"hi_pA":2725.609375,"lo_fires":false,"hi_fires":true,"reference_pA":2724.12109375,"at2000":false,"expected_at2000":false}
+PASS | Refractory | 1.5 ms | {"lo_pA":2183.5703125,"hi_pA":2186.546875,"lo_fires":false,"hi_fires":true,"reference_pA":2185.05859375,"at2000":false,"expected_at2000":false}
+PASS | Refractory | 2 ms | {"lo_pA":1856.421875,"hi_pA":1859.3984375,"lo_fires":false,"hi_fires":true,"reference_pA":1857.91015625,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 2.5 ms | {"lo_pA":1776.34375,"hi_pA":1779.3203125,"lo_fires":false,"hi_fires":true,"reference_pA":1777.83203125,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 3 ms | {"lo_pA":1749.9765625,"hi_pA":1752.953125,"lo_fires":false,"hi_fires":true,"reference_pA":1751.46484375,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 4 ms | {"lo_pA":1732.3984375,"hi_pA":1735.375,"lo_fires":false,"hi_fires":true,"reference_pA":1733.88671875,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 5 ms | {"lo_pA":1726.5390625,"hi_pA":1729.515625,"lo_fires":false,"hi_fires":true,"reference_pA":1728.02734375,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 7.5 ms | {"lo_pA":1727.515625,"hi_pA":1730.4921875,"lo_fires":false,"hi_fires":true,"reference_pA":1729.00390625,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 10 ms | {"lo_pA":1733.375,"hi_pA":1736.3515625,"lo_fires":false,"hi_fires":true,"reference_pA":1734.86328125,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 20 ms | {"lo_pA":1745.09375,"hi_pA":1748.0703125,"lo_fires":false,"hi_fires":true,"reference_pA":1746.58203125,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 50 ms | {"lo_pA":1681.6171875,"hi_pA":1684.59375,"lo_fires":false,"hi_fires":true,"reference_pA":1683.10546875,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 100 ms | {"lo_pA":1492.1640625,"hi_pA":1495.140625,"lo_fires":false,"hi_fires":true,"reference_pA":1493.65234375,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 200 ms | {"lo_pA":1241.1875,"hi_pA":1244.1640625,"lo_fires":false,"hi_fires":true,"reference_pA":1242.67578125,"at2000":true,"expected_at2000":true}
+PASS | Refractory | 500 ms | {"lo_pA":1126.9296875,"hi_pA":1129.90625,"lo_fires":false,"hi_fires":true,"reference_pA":1128.41796875,"at2000":true,"expected_at2000":true}
+PASS | Repetitive firing | 0 pA | {"spikes":0,"expected":0,"max_peak_time_error_ms":0,"early_Hz":null,"late_Hz":null,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":null,"post_min_mV":-71.88326710541816}
+PASS | Repetitive firing | 10 pA | {"spikes":0,"expected":0,"max_peak_time_error_ms":0,"early_Hz":null,"late_Hz":null,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":null,"post_min_mV":-72.01238831655733}
+PASS | Repetitive firing | 20 pA | {"spikes":3,"expected":3,"max_peak_time_error_ms":0,"early_Hz":2.9299736302373276,"late_Hz":null,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":null,"post_min_mV":-72.32400242936741}
+PASS | Repetitive firing | 30 pA | {"spikes":6,"expected":6,"max_peak_time_error_ms":0,"early_Hz":6.435006435006435,"late_Hz":5.727923627684964,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":10.988066825775656,"post_min_mV":-73.20395529537957}
+PASS | Repetitive firing | 50 pA | {"spikes":11,"expected":11,"max_peak_time_error_ms":0,"early_Hz":14.749262536873157,"late_Hz":10.756543564001435,"early_error_Hz":0,"late_error_Hz":1.7763568394002505e-15,"adaptation_percent":27.070634636070277,"post_min_mV":-73.91820367107606}
+PASS | Repetitive firing | 75 pA | {"spikes":18,"expected":18,"max_peak_time_error_ms":0,"early_Hz":25.80645161290323,"late_Hz":17.094017094017094,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":33.760683760683776,"post_min_mV":-76.34793638694629}
+PASS | Repetitive firing | 100 pA | {"spikes":24,"expected":24,"max_peak_time_error_ms":0,"early_Hz":36.29764065335753,"late_Hz":23.55712603062426,"early_error_Hz":0,"late_error_Hz":3.552713678800501e-15,"adaptation_percent":35.10011778563016,"post_min_mV":-78.53989664175818}
+PASS | Repetitive firing | 150 pA | {"spikes":38,"expected":38,"max_peak_time_error_ms":0,"early_Hz":55.401662049861486,"late_Hz":36.742192284139634,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":33.680342927127946,"post_min_mV":-78.46422350335307}
+PASS | Repetitive firing | 200 pA | {"spikes":51,"expected":51,"max_peak_time_error_ms":0,"early_Hz":72.20216606498194,"late_Hz":50.04170141784817,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":30.692243536280284,"post_min_mV":-78.7694243389337}
+PASS | Repetitive firing | 300 pA | {"spikes":77,"expected":77,"max_peak_time_error_ms":0,"early_Hz":101.01010101010102,"late_Hz":75.85335018963325,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":24.9051833122631,"post_min_mV":-80.17340962999013}
+PASS | Repetitive firing | 500 pA | {"spikes":123,"expected":123,"max_peak_time_error_ms":0,"early_Hz":143.88489208633095,"late_Hz":121.70385395537537,"early_error_Hz":0,"late_error_Hz":1.4210854715202004e-14,"adaptation_percent":15.415821501014126,"post_min_mV":-81.9606118545049}
+PASS | Repetitive firing | 1000 pA | {"spikes":203,"expected":203,"max_peak_time_error_ms":0,"early_Hz":210.52631578947367,"late_Hz":202.02020202020327,"early_error_Hz":0,"late_error_Hz":2.842170943040401e-14,"adaptation_percent":4.040404040403445,"post_min_mV":-82.55839423233023}
+PASS | Repetitive firing | 2000 pA | {"spikes":292,"expected":292,"max_peak_time_error_ms":0,"early_Hz":277.7777777777778,"late_Hz":291.2621359223282,"early_error_Hz":0,"late_error_Hz":5.684341886080802e-14,"adaptation_percent":-4.854368932038122,"post_min_mV":-82.62794709957154}
+PASS | M-current | 100 pA gM=0 diagnostic | {"spikes":47,"expected":47,"max_peak_time_error_ms":0,"early_Hz":47.05882352941177,"late_Hz":47.05882352941177,"early_error_Hz":0,"late_error_Hz":0,"adaptation_percent":0,"post_min_mV":-70.19903235446824}
+PASS | Playback | deterministic seek | {}
+PASS | Reference recordings | 5 full recordings with refinement | {"protocols":5,"points":187405,"max_voltage_mV":0.0015502653477277306}
+Audit: 63/63 passed; failures: 0

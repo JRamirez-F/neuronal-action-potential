@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Engine byte-identical",
+    "Exactly ten reusable release symbols; no changes to pump-bound elements",
+    "Pump release start matches bound ion center and radius",
+    "All released ions stay on their correct side of the membrane",
+    "Targets are species-matched, distinct, and never booked by channel recruitment",
+    "Reference release trajectories reach background scale and merge at matching positions",
+    "Original pump gate cycle and current still intact",
+    "Backward seeking reconstructs visible release state",
+    "Release freezes when paused",
+    "Pump release independent of optional channel recruitment toggle",
+    "Sustained stimulation and release coexist",
+    "No uncaught JS errors"
+  ],
+  "errors": []
+}

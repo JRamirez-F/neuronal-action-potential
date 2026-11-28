@@ -1,0 +1,251 @@
+{
+  "profile": {
+    "name": "Educational candidate (threshold calibration)",
+    "diameter": 61.4,
+    "length": 61.4,
+    "cm": 1.0,
+    "gl": 0.0205,
+    "el": -70.3,
+    "gna": 56.0,
+    "ena": 50.0,
+    "gkd": 6.0,
+    "ek": -90.0,
+    "gm": 0.075,
+    "vt": -66.5,
+    "tau_max": 608.0,
+    "temperature": 36.0
+  },
+  "model_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+  "derived": {
+    "rest_mV": -71.88326710541816,
+    "passive_gNa": 0.0028846428571428578,
+    "passive_gK": 0.017615357142857144,
+    "pump_gNa": 0.004066383309298722,
+    "pump_gK": 0.01643361669070128,
+    "pump_current_density": 0.165443663301821
+  },
+  "resting_currents_uA_cm2": {
+    "Nav": -0.000706906865192625,
+    "Kv delayed rectifier": 5.641435966064654e-06,
+    "M-type Kv": 0.03315824109029875,
+    "Na leak": -0.49562408304027034,
+    "K leak": 0.2977234440773771,
+    "Pump net": 0.165443663301821
+  },
+  "rest_net_species_passive_uA_cm2": [
+    -0.35229660272607216,
+    0.3522966027260721
+  ],
+  "rest_net_species_pump_uA_cm2": [
+    0.0,
+    -5.551115123125783e-17
+  ],
+  "pump_total_pA": 19.594615812252915,
+  "pump_cycles_per_second_whole_compartment": 122299972.40694451,
+  "Faraday_C_per_mol": 96485.33212,
+  "Avogadro_per_mol": 6.02214076e+23,
+  "algebraic_error_uA_cm2": {
+    "passive": 4.440892098500626e-16,
+    "pump": 8.881784197001252e-16
+  },
+  "checks": [
+    {
+      "protocol": "rest",
+      "mode": "passive",
+      "max_voltage_difference_mV": 0.0,
+      "max_gate_difference": 0.0,
+      "baseline_APs": 0,
+      "split_APs": 0,
+      "baseline_peak_mV": -71.88326710541816,
+      "split_peak_mV": -71.88326710541816,
+      "baseline_threshold_mV": null,
+      "split_threshold_mV": null
+    },
+    {
+      "protocol": "rest",
+      "mode": "pump",
+      "max_voltage_difference_mV": 0.0,
+      "max_gate_difference": 0.0,
+      "baseline_APs": 0,
+      "split_APs": 0,
+      "baseline_peak_mV": -71.88326710541816,
+      "split_peak_mV": -71.88326710541816,
+      "baseline_threshold_mV": null,
+      "split_threshold_mV": null
+    },
+    {
+      "protocol": "subthreshold",
+      "mode": "passive",
+      "max_voltage_difference_mV": 1.4210854715202004e-13,
+      "max_gate_difference": 9.228728892196614e-16,
+      "baseline_APs": 0,
+      "split_APs": 0,
+      "baseline_peak_mV": -63.802115008605625,
+      "split_peak_mV": -63.802115008605654,
+      "baseline_threshold_mV": null,
+      "split_threshold_mV": null
+    },
+    {
+      "protocol": "subthreshold",
+      "mode": "pump",
+      "max_voltage_difference_mV": 1.1368683772161603e-13,
+      "max_gate_difference": 7.494005416219807e-16,
+      "baseline_APs": 0,
+      "split_APs": 0,
+      "baseline_peak_mV": -63.802115008605625,
+      "split_peak_mV": -63.80211500860559,
+      "baseline_threshold_mV": null,
+      "split_threshold_mV": null
+    },
+    {
+      "protocol": "single_AP",
+      "mode": "passive",
+      "max_voltage_difference_mV": 3.0659919048048323e-12,
+      "max_gate_difference": 4.907185768843192e-14,
+      "baseline_APs": 1,
+      "split_APs": 1,
+      "baseline_peak_mV": 47.96936121964012,
+      "split_peak_mV": 47.96936121964038,
+      "baseline_threshold_mV": -55.006784311300095,
+      "split_threshold_mV": -55.0067843113004
+    },
+    {
+      "protocol": "single_AP",
+      "mode": "pump",
+      "max_voltage_difference_mV": 1.950439809661475e-12,
+      "max_gate_difference": 1.5765166949677223e-14,
+      "baseline_APs": 1,
+      "split_APs": 1,
+      "baseline_peak_mV": 47.96936121964012,
+      "split_peak_mV": 47.969361219640106,
+      "baseline_threshold_mV": -55.006784311300095,
+      "split_threshold_mV": -55.00678431130005
+    },
+    {
+      "protocol": "paired",
+      "mode": "passive",
+      "max_voltage_difference_mV": 1.8749446439869644e-11,
+      "max_gate_difference": 1.412203687323199e-13,
+      "baseline_APs": 2,
+      "split_APs": 2,
+      "baseline_peak_mV": 47.97689726672548,
+      "split_peak_mV": 47.97689726672553,
+      "baseline_threshold_mV": -53.62140334805866,
+      "split_threshold_mV": -53.62140334805866
+    },
+    {
+      "protocol": "paired",
+      "mode": "pump",
+      "max_voltage_difference_mV": 5.758771237651672e-11,
+      "max_gate_difference": 4.333200465111986e-13,
+      "baseline_APs": 2,
+      "split_APs": 2,
+      "baseline_peak_mV": 47.97689726672548,
+      "split_peak_mV": 47.97689726672547,
+      "baseline_threshold_mV": -53.62140334805866,
+      "split_threshold_mV": -53.621403348058664
+    },
+    {
+      "protocol": "train",
+      "mode": "passive",
+      "max_voltage_difference_mV": 9.381517784845528e-10,
+      "max_gate_difference": 6.731393220604787e-12,
+      "baseline_APs": 25,
+      "split_APs": 25,
+      "baseline_peak_mV": 47.63246796637041,
+      "split_peak_mV": 47.63246796637032,
+      "baseline_threshold_mV": -54.02119727415666,
+      "split_threshold_mV": -54.02119727415653
+    },
+    {
+      "protocol": "train",
+      "mode": "pump",
+      "max_voltage_difference_mV": 6.835865207222014e-10,
+      "max_gate_difference": 4.9464876639149225e-12,
+      "baseline_APs": 25,
+      "split_APs": 25,
+      "baseline_peak_mV": 47.63246796637041,
+      "split_peak_mV": 47.63246796637035,
+      "baseline_threshold_mV": -54.02119727415666,
+      "split_threshold_mV": -54.02119727415692
+    }
+  ],
+  "passed": true,
+  "protocol": {
+    "dt_ms": 0.02,
+    "max_step_ms": 0.1,
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "method": "DOP853",
+    "protocols": [
+      [
+        "rest",
+        [],
+        100
+      ],
+      [
+        "subthreshold",
+        [
+          [
+            10,
+            15,
+            200
+          ]
+        ],
+        100
+      ],
+      [
+        "single_AP",
+        [
+          [
+            10,
+            15,
+            500
+          ]
+        ],
+        500
+      ],
+      [
+        "paired",
+        [
+          [
+            2,
+            3,
+            2000
+          ],
+          [
+            5.77,
+            6.77,
+            2000
+          ]
+        ],
+        80
+      ],
+      [
+        "train",
+        [
+          [
+            10,
+            1010,
+            100
+          ]
+        ],
+        1510
+      ]
+    ],
+    "voltage_acceptance_mV": 0.001,
+    "algebraic_and_balance_acceptance_uA_cm2": 1e-10,
+    "voltage_grid_mV": [
+      -100,
+      60,
+      0.1
+    ],
+    "spike_detection": "model.features: positive local maxima"
+  },
+  "references": [
+    "Pospischil et al. 2008 doi:10.1007/s00422-008-0263-8",
+    "Gulledge et al. 2013 doi:10.1523/JNEUROSCI.0220-13.2013",
+    "SI constants https://physics.nist.gov/cuu/Constants/"
+  ],
+  "limitations": "Derived nonunique effective Na/K decomposition assuming no other leak ions, fixed ENa/EK and constant net pump current; exact electrical equivalence, not independent experimental fit. Species balance only at rest. No ATP, ion concentration or pump kinetics; no realistic pump blockade or activity-dependent pump AHP."
+}

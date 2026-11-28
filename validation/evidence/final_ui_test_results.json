@@ -1,0 +1,24 @@
+{
+  "checks": [
+    "Removed technical caption en",
+    "Removed schematic caption en",
+    "Removed representative count suffixes en",
+    "Kept channel headings en",
+    "Removed technical caption es",
+    "Removed schematic caption es",
+    "Removed representative count suffixes es",
+    "Kept channel headings es",
+    "Dashboard control visible and accessible",
+    "Keyboard starts same recording",
+    "Both buttons show Spanish pause",
+    "Language switch while playing",
+    "Main control pauses both",
+    "Dashboard toggles both",
+    "Automatic end synchronizes",
+    "Pending disables both",
+    "Run enables both",
+    "Mobile dashboard no overflow",
+    "No runtime errors"
+  ],
+  "errors": []
+}

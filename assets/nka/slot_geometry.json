@@ -1,0 +1,49 @@
+{
+  "viewBox": [
+    0,
+    0,
+    140,
+    150
+  ],
+  "slots": {
+    "Na": [
+      [
+        50,
+        47
+      ],
+      [
+        50,
+        60.5
+      ],
+      [
+        50,
+        74
+      ]
+    ],
+    "K": [
+      [
+        71,
+        53.75
+      ],
+      [
+        71,
+        67.25
+      ]
+    ]
+  },
+  "ion_radius": 4.3,
+  "slot_radius": 5.2,
+  "cavity_paths": {
+    "e1": "M45 37 H76 L82 43 V78 L78 84 V105 H43 V84 L39 78 V43 Z",
+    "na_occluded": "M45 37 H76 L82 43 V78 L76 84 H45 L39 78 V43 Z",
+    "e2p": "M43 15 H78 V37 L82 43 V78 L76 84 H45 L39 78 V43 L43 37 Z",
+    "k_occluded": "M45 37 H76 L82 43 V78 L76 84 H45 L39 78 V43 Z"
+  },
+  "occupancy": {
+    "e1": "Na",
+    "na_occluded": "Na",
+    "e2p": "K",
+    "k_occluded": "K"
+  },
+  "note": "Display positions only; two physical sites are shared, not five physical sites. Intracellular hanging domain removed; compact body and lateral accessory domain retained."
+}

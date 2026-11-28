@@ -1,0 +1,17 @@
+{
+  "eight phase controls": true,
+  "no simultaneous gates": true,
+  "no simultaneous Na and K occupancy": true,
+  "transport with correct side open": true,
+  "finite frame values": true,
+  "phase seek": true,
+  "next phase": true,
+  "previous phase": true,
+  "Na occluded three visible": true,
+  "K occluded two visible": true,
+  "play advances": true,
+  "pause freezes": true,
+  "reset": true,
+  "slider seek": true,
+  "no runtime errors": true
+}

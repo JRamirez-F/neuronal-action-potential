@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
+validation/output/
+validation/python_reference/animation_data/*.json.gz
+validation/python_reference/animation_data/*_overview.json
+validation/python_reference/trace_500pA.csv

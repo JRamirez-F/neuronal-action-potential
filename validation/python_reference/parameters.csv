@@ -1,0 +1,16 @@
+parameter,unit,reference_rat,educational_candidate,source_or_note
+length,um,61.4,61.4,Pospischil 2008 Fig 2a
+diameter,um,61.4,61.4,Pospischil 2008 Fig 2a
+Cm,uF/cm2,1,1,Pospischil 2008 section 2.1
+gLeak,mS/cm2,0.0205,0.0205,Pospischil 2008 Fig 2a
+ELeak,mV,-70.3,-70.3,Pospischil 2008 Fig 2a
+gNa,mS/cm2,56,56,Pospischil 2008 Fig 2a
+ENa,mV,50,50,Pospischil 2008 section 2.2.1
+gKd,mS/cm2,6,6,Pospischil 2008 Fig 2a
+EK,mV,-90,-90,Pospischil 2008 section 2.2.1 default
+gM,mS/cm2,0.075,0.075,Pospischil 2008 Fig 2a
+VT,mV,-56.2,-66.5,Fig 2a; educational shift calibrated to 500 pA 5 ms threshold at dV/dt 10 mV/ms
+tauMax,ms,608,608,Pospischil 2008 Fig 2a
+temperature,degC,36,36,Pospischil 2008 section 2.2
+Q10 fast gates,dimensionless,3,3,ModelDB 123623 HH_traub.mod; inactive at reference temperature
+Q10 M gate,dimensionless,2.3,2.3,ModelDB 123623 IM_cortex.mod; inactive at reference temperature

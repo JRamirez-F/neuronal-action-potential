@@ -1,0 +1,112 @@
+{
+  "schema_version": "0.2-step6.2",
+  "model_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+  "profile": {
+    "name": "Educational candidate (threshold calibration)",
+    "diameter": 61.4,
+    "length": 61.4,
+    "cm": 1.0,
+    "gl": 0.0205,
+    "el": -70.3,
+    "gna": 56.0,
+    "ena": 50.0,
+    "gkd": 6.0,
+    "ek": -90.0,
+    "gm": 0.075,
+    "vt": -66.5,
+    "tau_max": 608.0,
+    "temperature": 36.0
+  },
+  "area_cm2": 0.00011843678640327375,
+  "capacitance_pF": 118.43678640327374,
+  "derived_leak_and_pump": {
+    "rest_mV": -71.88326710541816,
+    "passive_gNa": 0.0028846428571428578,
+    "passive_gK": 0.017615357142857144,
+    "pump_gNa": 0.004066383309298722,
+    "pump_gK": 0.01643361669070128,
+    "pump_current_density": 0.165443663301821
+  },
+  "constants": {
+    "faraday_C_mol": 96485.33212,
+    "avogadro_per_mol": 6.02214076e+23,
+    "density_to_ions_ms": 739224.277111364
+  },
+  "kinetic_coefficients": {
+    "gate_order": [
+      "m",
+      "h",
+      "n",
+      "p"
+    ],
+    "alpha_m": [
+      0.32,
+      13,
+      4
+    ],
+    "beta_m": [
+      0.28,
+      40,
+      5
+    ],
+    "alpha_h": [
+      0.128,
+      17,
+      18
+    ],
+    "beta_h": [
+      4,
+      40,
+      5
+    ],
+    "alpha_n": [
+      0.032,
+      15,
+      5
+    ],
+    "beta_n": [
+      0.5,
+      10,
+      40
+    ],
+    "M": [
+      35,
+      10,
+      20,
+      3.3
+    ],
+    "Q10_fast": 3,
+    "Q10_M": 2.3,
+    "reference_temperature_C": 36,
+    "powers": [
+      3,
+      1,
+      4,
+      1
+    ],
+    "vtrap_taylor_cutoff": 1e-06
+  },
+  "playback_proposal": {
+    "base_slowdown": 1000,
+    "individual_spike_speed_multipliers": [
+      0.25,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "overview_slowdowns": [
+      1,
+      10,
+      100
+    ],
+    "display_refresh_Hz_target": 60
+  },
+  "status": "read-only generated snapshot; runtime configuration migration and browser integration deferred",
+  "references": [
+    "Pospischil et al. 2008 doi:10.1007/s00422-008-0263-8",
+    "ModelDB 123623 HH_traub.mod and IM_cortex.mod",
+    "Step 4 registry: derived leak and pump",
+    "SI constants; Step 5 registry"
+  ]
+}

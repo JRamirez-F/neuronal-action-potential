@@ -1,0 +1,39 @@
+{
+  "checks": [
+    "Initial noise enabled and single AP",
+    "Pump bottom readout hidden, dashboard retained",
+    "No warning text in source",
+    "Rest auto zoom and complete trace",
+    "Noisy baseline has genuine fluctuations",
+    "Noise off restores flat deterministic rest",
+    "Seed repeatability",
+    "Speed preserved sub",
+    "Full voltage range sub",
+    "Speed preserved single",
+    "Full voltage range single",
+    "Speed preserved train",
+    "Full voltage range train",
+    "Expected spike categories",
+    "AP inspection remains functional",
+    "Stable molecular panel 1600",
+    "Stable molecular panel 1200",
+    "Stable molecular panel 800",
+    "Stable molecular panel 390",
+    "Stable molecular panel 320",
+    "Warning elements always empty",
+    "No runtime errors"
+  ],
+  "noisy_rest": {
+    "min": -73.74549502678948,
+    "max": -71.32244445282184,
+    "mean": -72.38876718122701,
+    "sd": 0.6677385858710735,
+    "spikes": 0
+  },
+  "spike_counts": {
+    "sub": 0,
+    "single": 1,
+    "train": 13
+  },
+  "errors": []
+}

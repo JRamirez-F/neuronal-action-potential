@@ -1,0 +1,25 @@
+PASS English default
+PASS Spanish static UI
+PASS Recording and cursor preserved
+PASS Spanish live readouts
+PASS Spanish technical assumptions
+PASS Spanish experiment rest
+PASS Spanish experiment sub
+PASS Spanish experiment single
+PASS Spanish experiment train
+PASS Expected spike counts in Spanish
+PASS Spanish AP inspection
+PASS Spanish pending state
+PASS English restored while pending
+PASS Language change preserves running playback
+PASS Spanish no page overflow 1600
+PASS Spanish stable molecular height 1600
+PASS Spanish no page overflow 1200
+PASS Spanish stable molecular height 1200
+PASS Spanish no page overflow 800
+PASS Spanish stable molecular height 800
+PASS Spanish no page overflow 390
+PASS Spanish stable molecular height 390
+PASS Spanish no page overflow 320
+PASS Spanish stable molecular height 320
+PASS No runtime errors

@@ -1,0 +1,20 @@
+{
+  "checks": [
+    "Two pumps, five slots and five ion elements each",
+    "All SVG IDs unique and references valid",
+    "Pumps offset by half a cycle",
+    "Gate exclusivity over 12,001 phases",
+    "No simultaneous Na and K ion occupancy",
+    "Three Na, two K at respective fully bound states",
+    "Transport direction and complete cycle",
+    "Exact deterministic backward seek",
+    "Paused pumps freeze",
+    "Fine stepping advances pump phase",
+    "40 ms illustrative period",
+    "All current labels equal numerical model",
+    "Pump species flux stoichiometry and constant current",
+    "Sustained recording pumps synchronized",
+    "No uncaught runtime errors"
+  ],
+  "errors": []
+}

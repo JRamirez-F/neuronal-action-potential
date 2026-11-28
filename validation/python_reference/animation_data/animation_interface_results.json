@@ -1,0 +1,236 @@
+{
+  "schema_version": "0.2-step6.2",
+  "model_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+  "script_sha256": "4e22d3302c83ff80c639941628f94d7c247b81944a6e5909fb4c5c5f71e27c45",
+  "resting_conductances_sha256": "8779faded3684267d4207b8b201d82dfb93da4ad936b47b1a33ee3e085fcf672",
+  "checks": [
+    {
+      "name": "Frozen model identity",
+      "passed": true,
+      "sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    },
+    {
+      "name": "rest: synchronized finite columns",
+      "passed": true,
+      "samples": 3001,
+      "columns": 34
+    },
+    {
+      "name": "rest: current and dV/dt identity",
+      "passed": true,
+      "current_error": 4.163336342344337e-17,
+      "dv_error": 4.163336342344337e-17
+    },
+    {
+      "name": "rest: probabilities",
+      "passed": true,
+      "sum_error": 0.0
+    },
+    {
+      "name": "rest: pump, resting species and signed flux",
+      "passed": true,
+      "rest_balance": 5.551115123125783e-17,
+      "pump_roundoff_ions_ms": 2.9103830456733704e-11
+    },
+    {
+      "name": "rest: events and overview",
+      "passed": true,
+      "APs": 0,
+      "during_stimulus": 0,
+      "overview_bins": 1200
+    },
+    {
+      "name": "subthreshold: synchronized finite columns",
+      "passed": true,
+      "samples": 8001,
+      "columns": 34
+    },
+    {
+      "name": "subthreshold: current and dV/dt identity",
+      "passed": true,
+      "current_error": 1.6653345369377348e-16,
+      "dv_error": 2.220446049250313e-16
+    },
+    {
+      "name": "subthreshold: probabilities",
+      "passed": true,
+      "sum_error": 0.0
+    },
+    {
+      "name": "subthreshold: pump, resting species and signed flux",
+      "passed": true,
+      "rest_balance": 5.551115123125783e-17,
+      "pump_roundoff_ions_ms": 2.9103830456733704e-11
+    },
+    {
+      "name": "subthreshold: events and overview",
+      "passed": true,
+      "APs": 0,
+      "during_stimulus": 0,
+      "overview_bins": 1200
+    },
+    {
+      "name": "single_ap: synchronized finite columns",
+      "passed": true,
+      "samples": 100001,
+      "columns": 34
+    },
+    {
+      "name": "single_ap: current and dV/dt identity",
+      "passed": true,
+      "current_error": 1.1368683772161603e-13,
+      "dv_error": 1.1368683772161603e-13
+    },
+    {
+      "name": "single_ap: probabilities",
+      "passed": true,
+      "sum_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "single_ap: pump, resting species and signed flux",
+      "passed": true,
+      "rest_balance": 5.551115123125783e-17,
+      "pump_roundoff_ions_ms": 2.9103830456733704e-11
+    },
+    {
+      "name": "single_ap: events and overview",
+      "passed": true,
+      "APs": 1,
+      "during_stimulus": 1,
+      "overview_bins": 1200
+    },
+    {
+      "name": "paired_pulse: synchronized finite columns",
+      "passed": true,
+      "samples": 16001,
+      "columns": 34
+    },
+    {
+      "name": "paired_pulse: current and dV/dt identity",
+      "passed": true,
+      "current_error": 1.1368683772161603e-13,
+      "dv_error": 1.1368683772161603e-13
+    },
+    {
+      "name": "paired_pulse: probabilities",
+      "passed": true,
+      "sum_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "paired_pulse: pump, resting species and signed flux",
+      "passed": true,
+      "rest_balance": 5.551115123125783e-17,
+      "pump_roundoff_ions_ms": 2.9103830456733704e-11
+    },
+    {
+      "name": "paired_pulse: events and overview",
+      "passed": true,
+      "APs": 2,
+      "during_stimulus": 0,
+      "overview_bins": 1200
+    },
+    {
+      "name": "train: synchronized finite columns",
+      "passed": true,
+      "samples": 60401,
+      "columns": 34
+    },
+    {
+      "name": "train: current and dV/dt identity",
+      "passed": true,
+      "current_error": 1.1368683772161603e-13,
+      "dv_error": 1.1368683772161603e-13
+    },
+    {
+      "name": "train: probabilities",
+      "passed": true,
+      "sum_error": 1.1102230246251565e-16
+    },
+    {
+      "name": "train: pump, resting species and signed flux",
+      "passed": true,
+      "rest_balance": 5.551115123125783e-17,
+      "pump_roundoff_ions_ms": 2.9103830456733704e-11
+    },
+    {
+      "name": "train: events and overview",
+      "passed": true,
+      "APs": 25,
+      "during_stimulus": 24,
+      "overview_bins": 1200
+    },
+    {
+      "name": "Single AP interpolation against finer recording",
+      "passed": true,
+      "max_voltage_mV": 0.03136507816461531,
+      "max_gate": 0.00022176836896081742,
+      "max_current_uA_cm2": 0.6065594368363918
+    },
+    {
+      "name": "Serialized single AP exact round-trip",
+      "passed": true
+    },
+    {
+      "name": "Seek backward is deterministic",
+      "passed": true
+    }
+  ],
+  "protocols": {
+    "rest": {
+      "samples": 3001,
+      "AP_count": 0,
+      "APs_during_stimulus": 0,
+      "peak_mV": -71.88326710541816,
+      "min_mV": -71.88326710541816,
+      "current_error": 4.163336342344337e-17,
+      "compressed_bytes": 14002
+    },
+    "subthreshold": {
+      "samples": 8001,
+      "AP_count": 0,
+      "APs_during_stimulus": 0,
+      "peak_mV": -63.80211500860551,
+      "min_mV": -71.88326710541816,
+      "current_error": 1.6653345369377348e-16,
+      "compressed_bytes": 1573678
+    },
+    "single_ap": {
+      "samples": 100001,
+      "AP_count": 1,
+      "APs_during_stimulus": 1,
+      "peak_mV": 47.99146075341119,
+      "min_mV": -75.8307348735322,
+      "current_error": 1.1368683772161603e-13,
+      "compressed_bytes": 19971656
+    },
+    "paired_pulse": {
+      "samples": 16001,
+      "AP_count": 2,
+      "APs_during_stimulus": 0,
+      "peak_mV": 47.99518361898816,
+      "min_mV": -77.19383032742336,
+      "current_error": 1.1368683772161603e-13,
+      "compressed_bytes": 3414503
+    },
+    "train": {
+      "samples": 60401,
+      "AP_count": 25,
+      "APs_during_stimulus": 24,
+      "peak_mV": 47.63246796574983,
+      "min_mV": -78.53989665306399,
+      "current_error": 1.1368683772161603e-13,
+      "compressed_bytes": 13646719
+    }
+  },
+  "tolerances": {
+    "current_identity_uA_cm2": 1e-10,
+    "probability": 1e-12,
+    "rest_balance_uA_cm2": 1e-10,
+    "dv_mV_ms": 1e-09,
+    "interpolated_voltage_mV": 0.15,
+    "interpolated_gate": 0.003,
+    "interpolated_current_uA_cm2": 2.0
+  },
+  "all_checks_passed": true,
+  "limitations": "Export/seek verification only; no live browser solver, particle trajectories, experimental validation, dynamic concentrations or ATP kinetics. Interpolation checked for single AP only. Event detection limited to these protocols. Snapshot is not runtime config."
+}

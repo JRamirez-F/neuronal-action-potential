@@ -1,0 +1,24 @@
+PASS Initial noise enabled and single AP
+PASS Pump bottom readout hidden, dashboard retained
+PASS No warning text in source
+PASS Rest auto zoom and complete trace
+{'min': -73.74549502678948, 'max': -71.32244445282184, 'mean': -72.38876718122701, 'sd': 0.6677385858710735, 'spikes': 0}
+PASS Noisy baseline has genuine fluctuations
+PASS Noise off restores flat deterministic rest
+PASS Seed repeatability
+PASS Speed preserved sub
+PASS Full voltage range sub
+PASS Speed preserved single
+PASS Full voltage range single
+PASS Speed preserved train
+PASS Full voltage range train
+counts {'sub': 0, 'single': 1, 'train': 13}
+PASS Expected spike categories
+PASS AP inspection remains functional
+PASS Stable molecular panel 1600
+PASS Stable molecular panel 1200
+PASS Stable molecular panel 800
+PASS Stable molecular panel 390
+PASS Stable molecular panel 320
+PASS Warning elements always empty
+PASS No runtime errors

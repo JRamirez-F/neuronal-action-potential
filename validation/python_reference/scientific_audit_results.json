@@ -1,0 +1,118 @@
+{
+  "audit_version": "0.2-step5.1",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "checks": [
+    {
+      "name": "Frozen model source hash (LF normalized)",
+      "passed": true,
+      "raw_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+      "normalized_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    },
+    {
+      "name": "Parameter profile: Rat RS, Fig. 2a",
+      "passed": true
+    },
+    {
+      "name": "Parameter profile: Educational candidate (threshold calibration)",
+      "passed": true
+    },
+    {
+      "name": "Parameter profile: ModelDB sPY template",
+      "passed": true
+    },
+    {
+      "name": "Independent kinetic equation comparison",
+      "passed": true,
+      "points": 2916,
+      "max_inf_error": 1.1102230246251565e-16,
+      "max_tau_error_ms": 1.1368683772161603e-13
+    },
+    {
+      "name": "Rest and geometry",
+      "passed": true,
+      "rest_mV": -71.88326710541816,
+      "capacitance_pF": 118.43678640327374,
+      "residual": 6.938893903907228e-17
+    },
+    {
+      "name": "Reference AP regression",
+      "passed": true,
+      "features": {
+        "rest_mV": -71.88326710541816,
+        "spikes": 1,
+        "max_mV": 47.991460753789774,
+        "threshold_mV": -55.005891649646564,
+        "threshold_time_ms": 13.646026824239117,
+        "peak_mV": 47.991460753789774,
+        "peak_time_ms": 14.350000000000001,
+        "amplitude_mV": 102.99735240343634,
+        "halfwidth_ms": 0.712480926769965,
+        "max_upstroke_mV_ms": 743.1844383495868,
+        "max_downstroke_mV_ms": -134.48829793908868,
+        "trough_mV": -75.83073485728143,
+        "ahp_from_rest_mV": 3.9474677518632717
+      }
+    },
+    {
+      "name": "200 pA / 5 ms regression",
+      "passed": true,
+      "spikes": 0,
+      "max_mV": -63.802115008605504
+    },
+    {
+      "name": "500 pA / 1 ms regression",
+      "passed": true,
+      "spikes": 0,
+      "max_mV": -67.70625623826604
+    },
+    {
+      "name": "300 pA / 5 ms regression",
+      "passed": true,
+      "spikes": 1,
+      "max_mV": 47.562611401709724
+    },
+    {
+      "name": "Leak and pump identity",
+      "passed": true,
+      "algebra_error": 8.881784197001252e-16,
+      "species_balance": [
+        0.0,
+        -5.551115123125783e-17
+      ],
+      "pump_current_density": 0.165443663301821,
+      "gNa": 0.004066383309298722,
+      "gK": 0.01643361669070128
+    },
+    {
+      "name": "Historical model hash: strength_duration_results.json",
+      "passed": true,
+      "recorded": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    },
+    {
+      "name": "Historical model hash: refractory_results.json",
+      "passed": true,
+      "recorded": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    },
+    {
+      "name": "Historical model hash: repetitive_firing_results.json",
+      "passed": true,
+      "recorded": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    },
+    {
+      "name": "Historical model hash: resting_conductances_results.json",
+      "passed": true,
+      "recorded": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+    }
+  ],
+  "historical_outputs": {
+    "strength_duration_results.json": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+    "refractory_results.json": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+    "repetitive_firing_results.json": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+    "resting_conductances_results.json": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43"
+  },
+  "all_checks_passed": true,
+  "limitations": "Algebraic source transcription and selected regressions only; not NEURON parity or independent experimental validation. Temperature grid tests code algebra only."
+}

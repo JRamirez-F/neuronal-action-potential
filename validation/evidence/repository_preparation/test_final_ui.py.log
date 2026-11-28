@@ -1,0 +1,19 @@
+PASS Removed technical caption en
+PASS Removed schematic caption en
+PASS Removed representative count suffixes en
+PASS Kept channel headings en
+PASS Removed technical caption es
+PASS Removed schematic caption es
+PASS Removed representative count suffixes es
+PASS Kept channel headings es
+PASS Dashboard control visible and accessible
+PASS Keyboard starts same recording
+PASS Both buttons show Spanish pause
+PASS Language switch while playing
+PASS Main control pauses both
+PASS Dashboard toggles both
+PASS Automatic end synchronizes
+PASS Pending disables both
+PASS Run enables both
+PASS Mobile dashboard no overflow
+PASS No runtime errors

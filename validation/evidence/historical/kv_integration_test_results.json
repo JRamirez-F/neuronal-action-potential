@@ -1,0 +1,406 @@
+{
+  "checks": [
+    "No initial JS errors",
+    "Six NaV, four Kd, two M",
+    "Unique SVG IDs",
+    "Rest probabilities and allocations",
+    "NaV threshold readout unchanged",
+    "NaV peak allocation unchanged",
+    "Both Kv fractions and target counts agree through AP",
+    "Delayed rectifier opens during AP",
+    "Intermediate Kv geometry displayed",
+    "Deterministic backward seeking",
+    "Spike window preserved by slider",
+    "Fine step preserved",
+    "Mode selection retains previous recording",
+    "Sustained recording available",
+    "Sustained Kv fractions and target counts agree",
+    "M fraction increases during sustained firing",
+    "No JS errors after interactions"
+  ],
+  "brief_samples": [
+    {
+      "t": 10,
+      "v": -71.88326710541816,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 5.19e-06,
+        "p": 5.1898945198813354e-06,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 2.44,
+        "p": 2.4403400092971776,
+        "correct": true
+      }
+    },
+    {
+      "t": 13.65,
+      "v": -54.966256025406715,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.00516,
+        "p": 0.0051603581049337426,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 2.527,
+        "p": 2.52727305734873,
+        "correct": true
+      }
+    },
+    {
+      "t": 14.15,
+      "v": -24.482992103169046,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.072,
+        "p": 0.07150656900825524,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 2.592,
+        "p": 2.592242862892466,
+        "correct": true
+      }
+    },
+    {
+      "t": 14.35,
+      "v": 47.991460136503306,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 5.614,
+        "p": 5.613554243373062,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 6.074,
+        "p": 6.074143630319611,
+        "correct": true
+      }
+    },
+    {
+      "t": 14.6,
+      "v": 34.01977692574474,
+      "kd": {
+        "n": 1,
+        "actual": 1,
+        "expected": 1,
+        "shown": 32.328,
+        "p": 32.328374248850466,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 12.297,
+        "p": 12.297296352967034,
+        "correct": true
+      }
+    },
+    {
+      "t": 14.8,
+      "v": 9.686220746544626,
+      "kd": {
+        "n": 2,
+        "actual": 2,
+        "expected": 2,
+        "shown": 49.149,
+        "p": 49.1485311049661,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 14.061,
+        "p": 14.060821032874529,
+        "correct": true
+      }
+    },
+    {
+      "t": 15,
+      "v": -16.28378149644454,
+      "kd": {
+        "n": 2,
+        "actual": 2,
+        "expected": 2,
+        "shown": 54.64,
+        "p": 54.63955181024141,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 14.525,
+        "p": 14.52489996345005,
+        "correct": true
+      }
+    },
+    {
+      "t": 15.5,
+      "v": -58.68646481973134,
+      "kd": {
+        "n": 1,
+        "actual": 1,
+        "expected": 1,
+        "shown": 32.487,
+        "p": 32.48716914862964,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 14.645,
+        "p": 14.644934227871195,
+        "correct": true
+      }
+    },
+    {
+      "t": 16,
+      "v": -72.2103365510638,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 8.902,
+        "p": 8.901797039620115,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 14.593,
+        "p": 14.593403214233867,
+        "correct": true
+      }
+    },
+    {
+      "t": 20,
+      "v": -75.3355452912407,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 8.2e-05,
+        "p": 8.204166698348309e-05,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 13.95,
+        "p": 13.950228413312246,
+        "correct": true
+      }
+    },
+    {
+      "t": 50,
+      "v": -75.80513465861725,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 3.04e-07,
+        "p": 3.039240172353175e-07,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 9.911,
+        "p": 9.911046134257532,
+        "correct": true
+      }
+    }
+  ],
+  "sustained_samples": [
+    {
+      "t": 0,
+      "v": -71.88326710541816,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 5.19e-06,
+        "p": 5.1898945198813354e-06,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 2.44,
+        "p": 2.4403400092971776,
+        "correct": true
+      }
+    },
+    {
+      "t": 50,
+      "v": -61.682177785061974,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.00223,
+        "p": 0.002226143728424877,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 12.442,
+        "p": 12.442221388932968,
+        "correct": true
+      }
+    },
+    {
+      "t": 100,
+      "v": -69.31639790650166,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 2.1e-05,
+        "p": 2.1027992314522057e-05,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 24.89,
+        "p": 24.890454972322733,
+        "correct": true
+      }
+    },
+    {
+      "t": 200,
+      "v": -61.90546083153725,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.0024,
+        "p": 0.0023953590362896177,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 23.976,
+        "p": 23.97559493855636,
+        "correct": true
+      }
+    },
+    {
+      "t": 300,
+      "v": -71.04358788712987,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 8.68e-06,
+        "p": 8.684782622285614e-06,
+        "correct": true
+      },
+      "m": {
+        "n": 1,
+        "actual": 1,
+        "expected": 1,
+        "shown": 29.937,
+        "p": 29.937110398371797,
+        "correct": true
+      }
+    },
+    {
+      "t": 400,
+      "v": -65.66122532379318,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.00026,
+        "p": 0.00025983056740087597,
+        "correct": true
+      },
+      "m": {
+        "n": 1,
+        "actual": 1,
+        "expected": 1,
+        "shown": 26.356,
+        "p": 26.35597643013339,
+        "correct": true
+      }
+    },
+    {
+      "t": 500,
+      "v": -59.48237212740404,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 0.00715,
+        "p": 0.007147444362034301,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 23.988,
+        "p": 23.987959098764524,
+        "correct": true
+      }
+    },
+    {
+      "t": 600,
+      "v": -76.75730603600121,
+      "kd": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 1.47e-07,
+        "p": 1.4652888578880362e-07,
+        "correct": true
+      },
+      "m": {
+        "n": 0,
+        "actual": 0,
+        "expected": 0,
+        "shown": 9.752,
+        "p": 9.75169622412329,
+        "correct": true
+      }
+    }
+  ],
+  "errors": []
+}

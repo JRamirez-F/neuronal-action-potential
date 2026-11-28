@@ -1,0 +1,84 @@
+{
+  "candidate": "0.3.1-preview",
+  "solver": "fixed-step RK4; pulse edges split",
+  "step_ms": 0.0025,
+  "refined_step_ms": 0.00125,
+  "thresholds": {
+    "voltage_mV": 0.15,
+    "gate": 0.003,
+    "current_uA_cm2": 2,
+    "refinement_mV": 0.15
+  },
+  "rows": [
+    {
+      "name": "rest",
+      "samples": 3001,
+      "spikes": 0,
+      "expected": 0,
+      "max_voltage_error_mV": 0,
+      "max_gate_error": 0,
+      "max_current_error_uA_cm2": 0,
+      "max_refinement_voltage_error_mV": 0,
+      "current_identity_error": 4.163336342344337e-17,
+      "probability_sum_error": 0,
+      "passed": true
+    },
+    {
+      "name": "subthreshold",
+      "samples": 8001,
+      "spikes": 0,
+      "expected": 0,
+      "max_voltage_error_mV": 4.781952611665474e-12,
+      "max_gate_error": 4.167759887208078e-12,
+      "max_current_error_uA_cm2": 4.9684076297573654e-11,
+      "max_refinement_voltage_error_mV": 2.5153212845907547e-12,
+      "current_identity_error": 2.220446049250313e-16,
+      "probability_sum_error": 0,
+      "passed": true
+    },
+    {
+      "name": "single_ap",
+      "samples": 100001,
+      "spikes": 1,
+      "expected": 1,
+      "max_voltage_error_mV": 0.000002004747976513954,
+      "max_gate_error": 2.0763312513771837e-8,
+      "max_current_error_uA_cm2": 0.00005176230570214102,
+      "max_refinement_voltage_error_mV": 0.000001880791138830773,
+      "current_identity_error": 1.1368683772161603e-13,
+      "probability_sum_error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "name": "paired_pulse",
+      "samples": 16001,
+      "spikes": 2,
+      "expected": 2,
+      "max_voltage_error_mV": 0.000027620388980409416,
+      "max_gate_error": 2.2044139147414654e-7,
+      "max_current_error_uA_cm2": 0.00031300920130661325,
+      "max_refinement_voltage_error_mV": 0.000025112233826618535,
+      "current_identity_error": 1.1368683772161603e-13,
+      "probability_sum_error": 0,
+      "passed": true
+    },
+    {
+      "name": "train",
+      "samples": 60401,
+      "spikes": 25,
+      "expected": 25,
+      "max_voltage_error_mV": 0.0015502653477277306,
+      "max_gate_error": 0.00001104468345880516,
+      "max_current_error_uA_cm2": 0.018726646763070676,
+      "max_refinement_voltage_error_mV": 0.0014630062961336066,
+      "current_identity_error": 1.1368683772161603e-13,
+      "probability_sum_error": 1.1102230246251565e-16,
+      "passed": true
+    }
+  ],
+  "rest_species_uA_cm2": [
+    0,
+    -5.551115123125783e-17
+  ],
+  "all_preview_checks_passed": true
+}

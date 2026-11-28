@@ -1,0 +1,134 @@
+{
+  "profile": "Educational candidate (threshold calibration)",
+  "model_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+  "protocol": {
+    "durations_ms": [
+      0.25,
+      0.5,
+      1,
+      2,
+      3,
+      5,
+      10,
+      20,
+      50,
+      100,
+      200,
+      500
+    ],
+    "post_ms": 60.0,
+    "current_tolerance_pA": 0.25,
+    "max_step_ms": 2.0,
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "method": "DOP853",
+    "spike_detection": "first upward 0 mV crossing during pulse or post-pulse window",
+    "initial_state": "steady equilibrium",
+    "chronaxie_duration_tolerance_ms": 0.001,
+    "refined_max_step_ms": 0.5,
+    "refined_post_ms": 120
+  },
+  "rheobase_estimate_pA": 16.4794921875,
+  "rheobase_pulse_ms": 500,
+  "chronaxie_estimate_ms": 46.91314898490906,
+  "chronaxie_bracket_ms": [
+    46.912672157287595,
+    46.91362581253051
+  ],
+  "refined_checks": [
+    {
+      "duration_ms": 1,
+      "default_pA": 1127.0751953125,
+      "refined_pA": 1126.5869140625,
+      "difference_pA": -0.48828125
+    },
+    {
+      "duration_ms": 5,
+      "default_pA": 232.0556640625,
+      "refined_pA": 232.0556640625,
+      "difference_pA": 0.0
+    },
+    {
+      "duration_ms": 500,
+      "default_pA": 16.4794921875,
+      "refined_pA": 16.4794921875,
+      "difference_pA": 0.0
+    }
+  ],
+  "thresholds": [
+    {
+      "duration_ms": 0.25,
+      "no_spike_pA": 4485.595703125,
+      "spike_pA": 4485.83984375,
+      "threshold_estimate_pA": 4485.7177734375
+    },
+    {
+      "duration_ms": 0.5,
+      "no_spike_pA": 2246.337890625,
+      "spike_pA": 2246.58203125,
+      "threshold_estimate_pA": 2246.4599609375
+    },
+    {
+      "duration_ms": 1,
+      "no_spike_pA": 1126.953125,
+      "spike_pA": 1127.197265625,
+      "threshold_estimate_pA": 1127.0751953125
+    },
+    {
+      "duration_ms": 2,
+      "no_spike_pA": 567.3828125,
+      "spike_pA": 567.626953125,
+      "threshold_estimate_pA": 567.5048828125
+    },
+    {
+      "duration_ms": 3,
+      "no_spike_pA": 381.103515625,
+      "spike_pA": 381.34765625,
+      "threshold_estimate_pA": 381.2255859375
+    },
+    {
+      "duration_ms": 5,
+      "no_spike_pA": 231.93359375,
+      "spike_pA": 232.177734375,
+      "threshold_estimate_pA": 232.0556640625
+    },
+    {
+      "duration_ms": 10,
+      "no_spike_pA": 120.1171875,
+      "spike_pA": 120.361328125,
+      "threshold_estimate_pA": 120.2392578125
+    },
+    {
+      "duration_ms": 20,
+      "no_spike_pA": 64.453125,
+      "spike_pA": 64.697265625,
+      "threshold_estimate_pA": 64.5751953125
+    },
+    {
+      "duration_ms": 50,
+      "no_spike_pA": 31.494140625,
+      "spike_pA": 31.73828125,
+      "threshold_estimate_pA": 31.6162109375
+    },
+    {
+      "duration_ms": 100,
+      "no_spike_pA": 21.240234375,
+      "spike_pA": 21.484375,
+      "threshold_estimate_pA": 21.3623046875
+    },
+    {
+      "duration_ms": 200,
+      "no_spike_pA": 17.08984375,
+      "spike_pA": 17.333984375,
+      "threshold_estimate_pA": 17.2119140625
+    },
+    {
+      "duration_ms": 500,
+      "no_spike_pA": 16.357421875,
+      "spike_pA": 16.6015625,
+      "threshold_estimate_pA": 16.4794921875
+    }
+  ],
+  "reference": "Pospischil et al. 2008 doi:10.1007/s00422-008-0263-8; EDU calibration unchanged",
+  "limitations": "Finite pulse estimate of rheobase; first-spike criterion, not sustained firing; bisection assumes a locally monotone firing boundary; not experimental validation."
+}

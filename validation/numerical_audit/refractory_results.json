@@ -1,0 +1,302 @@
+{
+  "profile": "Educational candidate (threshold calibration)",
+  "model_sha256": "d571dac229247148a06f53e279a8a51d5f72e75463bb862b65307ed22d426d43",
+  "first_peak_ms": 3.77,
+  "resting_threshold_pA": 1127.44140625,
+  "resting_threshold_bracket_pA": [
+    1126.953125,
+    1127.9296875
+  ],
+  "protocol": {
+    "first_start_ms": 2.0,
+    "pulse_width_ms": 1.0,
+    "first_current_pA": 2000.0,
+    "delay_reference": "first AP peak, conditioning pulse alone",
+    "delays_ms": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      4.0,
+      5.0,
+      7.5,
+      10.0,
+      20.0,
+      50.0,
+      100.0,
+      200.0,
+      500.0
+    ],
+    "scan_pA": [
+      0.0,
+      500.0,
+      1000.0,
+      1500.0,
+      2000.0,
+      3000.0,
+      4000.0
+    ],
+    "educational_test_pA": 2000.0,
+    "post_ms": 60.0,
+    "sample_ms": 0.02,
+    "max_step_ms": 2.0,
+    "method": "DOP853",
+    "rtol": 1e-09,
+    "atol": 1e-11,
+    "bracket_tolerance_pA": 1.0,
+    "trough_mV": -40.0,
+    "cross_mV": 0.0,
+    "criterion": "distinct upward 0 mV crossing after trough <= -40 mV since first peak; inward Na current exceeds applied current density at crossing",
+    "refined_max_step_ms": 0.5,
+    "refined_sample_ms": 0.01,
+    "refined_post_ms": 120.0
+  },
+  "rows": [
+    {
+      "delay_from_first_peak_ms": 0.25,
+      "lower_pA": null,
+      "upper_pA": null,
+      "threshold_pA": null,
+      "threshold_ratio": null,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": 34.001616165521305,
+      "Na_availability": 0.15412082205134836,
+      "gKd_mS_cm2": 1.900033091266942,
+      "gM_mS_cm2": 0.00925133923000611
+    },
+    {
+      "delay_from_first_peak_ms": 0.5,
+      "lower_pA": null,
+      "upper_pA": null,
+      "threshold_pA": null,
+      "threshold_ratio": null,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": 2.757115674043148,
+      "Na_availability": 0.05725767781307646,
+      "gKd_mS_cm2": 3.0612056473411933,
+      "gM_mS_cm2": 0.010704639570074878
+    },
+    {
+      "delay_from_first_peak_ms": 0.75,
+      "lower_pA": null,
+      "upper_pA": null,
+      "threshold_pA": null,
+      "threshold_ratio": null,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": -27.740210613423425,
+      "Na_availability": 0.028068268992409606,
+      "gKd_mS_cm2": 3.1734208770138745,
+      "gM_mS_cm2": 0.01096631089634332
+    },
+    {
+      "delay_from_first_peak_ms": 1.0,
+      "lower_pA": null,
+      "upper_pA": null,
+      "threshold_pA": null,
+      "threshold_ratio": null,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": -48.473007144050165,
+      "Na_availability": 0.042211934157458345,
+      "gKd_mS_cm2": 2.509124738632144,
+      "gM_mS_cm2": 0.011002763703447242
+    },
+    {
+      "delay_from_first_peak_ms": 1.25,
+      "lower_pA": 2723.6328125,
+      "upper_pA": 2724.609375,
+      "threshold_pA": 2724.12109375,
+      "threshold_ratio": 2.4161974880900825,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": -63.37680413284812,
+      "Na_availability": 0.08777182833895382,
+      "gKd_mS_cm2": 1.5603029698968616,
+      "gM_mS_cm2": 0.010997583455417619
+    },
+    {
+      "delay_from_first_peak_ms": 1.5,
+      "lower_pA": 2184.5703125,
+      "upper_pA": 2185.546875,
+      "threshold_pA": 2185.05859375,
+      "threshold_ratio": 1.9380684278908618,
+      "second_AP_2000pA": false,
+      "pretest_V_mV": -70.12821407406108,
+      "Na_availability": 0.16319560434425198,
+      "gKd_mS_cm2": 0.8198063356527461,
+      "gM_mS_cm2": 0.010978553055119572
+    },
+    {
+      "delay_from_first_peak_ms": 2.0,
+      "lower_pA": 1857.421875,
+      "upper_pA": 1858.3984375,
+      "threshold_pA": 1857.91015625,
+      "threshold_ratio": 1.6478995236032914,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -74.06212080480864,
+      "Na_availability": 0.33621372458315824,
+      "gKd_mS_cm2": 0.1870436001396628,
+      "gM_mS_cm2": 0.010924743531197928
+    },
+    {
+      "delay_from_first_peak_ms": 2.5,
+      "lower_pA": 1777.34375,
+      "upper_pA": 1778.3203125,
+      "threshold_pA": 1777.83203125,
+      "threshold_ratio": 1.5768731052403637,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -74.84489619504237,
+      "Na_availability": 0.4867985150931278,
+      "gKd_mS_cm2": 0.04001067856985702,
+      "gM_mS_cm2": 0.010864826920836785
+    },
+    {
+      "delay_from_first_peak_ms": 3.0,
+      "lower_pA": 1750.9765625,
+      "upper_pA": 1751.953125,
+      "threshold_pA": 1751.46484375,
+      "threshold_ratio": 1.5534863577306193,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.03213425302778,
+      "Na_availability": 0.6055309984426929,
+      "gKd_mS_cm2": 0.008569182967129992,
+      "gM_mS_cm2": 0.010803854686079254
+    },
+    {
+      "delay_from_first_peak_ms": 4.0,
+      "lower_pA": 1733.3984375,
+      "upper_pA": 1734.375,
+      "threshold_pA": 1733.88671875,
+      "threshold_ratio": 1.537895192724123,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.13407794113657,
+      "Na_availability": 0.7678000420213891,
+      "gKd_mS_cm2": 0.0004259061072550494,
+      "gM_mS_cm2": 0.010682135376116186
+    },
+    {
+      "delay_from_first_peak_ms": 5.0,
+      "lower_pA": 1727.5390625,
+      "upper_pA": 1728.515625,
+      "threshold_pA": 1728.02734375,
+      "threshold_ratio": 1.5326981377219575,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.19394379312122,
+      "Na_availability": 0.8635352073471362,
+      "gKd_mS_cm2": 2.615850269610014e-05,
+      "gM_mS_cm2": 0.010561474887230447
+    },
+    {
+      "delay_from_first_peak_ms": 7.5,
+      "lower_pA": 1728.515625,
+      "upper_pA": 1729.4921875,
+      "threshold_pA": 1729.00390625,
+      "threshold_ratio": 1.5335643135556518,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.32340040001267,
+      "Na_availability": 0.9639225075048776,
+      "gKd_mS_cm2": 1.8157792807033684e-07,
+      "gM_mS_cm2": 0.010264952815033266
+    },
+    {
+      "delay_from_first_peak_ms": 10.0,
+      "lower_pA": 1734.375,
+      "upper_pA": 1735.3515625,
+      "threshold_pA": 1734.86328125,
+      "threshold_ratio": 1.5387613685578172,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.43279047406273,
+      "Na_availability": 0.9903191867025858,
+      "gKd_mS_cm2": 3.438558152747632e-08,
+      "gM_mS_cm2": 0.009975945794284352
+    },
+    {
+      "delay_from_first_peak_ms": 20.0,
+      "lower_pA": 1746.09375,
+      "upper_pA": 1747.0703125,
+      "threshold_pA": 1746.58203125,
+      "threshold_ratio": 1.5491554785621482,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.70648673588391,
+      "Na_availability": 0.9995692274991668,
+      "gKd_mS_cm2": 2.0057713677810913e-08,
+      "gM_mS_cm2": 0.008897435132957512
+    },
+    {
+      "delay_from_first_peak_ms": 50.0,
+      "lower_pA": 1682.6171875,
+      "upper_pA": 1683.59375,
+      "threshold_pA": 1683.10546875,
+      "threshold_ratio": 1.4928540493720226,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -75.59660355067783,
+      "Na_availability": 0.9996043063284742,
+      "gKd_mS_cm2": 2.1068650528107218e-08,
+      "gM_mS_cm2": 0.00638107518374702
+    },
+    {
+      "delay_from_first_peak_ms": 100.0,
+      "lower_pA": 1493.1640625,
+      "upper_pA": 1494.140625,
+      "threshold_pA": 1493.65234375,
+      "threshold_ratio": 1.32481593763534,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -74.46789930238282,
+      "Na_availability": 0.9994744230854389,
+      "gKd_mS_cm2": 4.773064742234553e-08,
+      "gM_mS_cm2": 0.003986467290564467
+    },
+    {
+      "delay_from_first_peak_ms": 200.0,
+      "lower_pA": 1242.1875,
+      "upper_pA": 1243.1640625,
+      "threshold_pA": 1242.67578125,
+      "threshold_ratio": 1.1022087483759204,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -72.74121162601645,
+      "Na_availability": 0.9991784010690734,
+      "gKd_mS_cm2": 1.675867212592557e-07,
+      "gM_mS_cm2": 0.002307106035350587
+    },
+    {
+      "delay_from_first_peak_ms": 500.0,
+      "lower_pA": 1127.9296875,
+      "upper_pA": 1128.90625,
+      "threshold_pA": 1128.41796875,
+      "threshold_ratio": 1.0008661758336943,
+      "second_AP_2000pA": true,
+      "pretest_V_mV": -71.89434600809008,
+      "Na_availability": 0.9989741425588383,
+      "gKd_mS_cm2": 3.089116933799568e-07,
+      "gM_mS_cm2": 0.0018338188696749133
+    }
+  ],
+  "refined_checks": [
+    {
+      "delay_ms": 2.0,
+      "default_pA": 1857.91015625,
+      "refined_pA": 1857.91015625,
+      "difference_pA": 0.0
+    },
+    {
+      "delay_ms": 5.0,
+      "default_pA": 1728.02734375,
+      "refined_pA": 1728.02734375,
+      "difference_pA": 0.0
+    },
+    {
+      "delay_ms": 50.0,
+      "default_pA": 1683.10546875,
+      "refined_pA": 1683.10546875,
+      "difference_pA": 0.0
+    }
+  ],
+  "references": [
+    "Pospischil et al. 2008 doi:10.1007/s00422-008-0263-8; unchanged EDU profile",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3156869/"
+  ],
+  "limitations": "Finite scan and operational spike criterion; absence of detected AP does not establish absolute refractory duration; bisection assumes local monotonicity; scan may miss narrow response windows; not experimental validation."
+}
