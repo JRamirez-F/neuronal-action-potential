@@ -1,6 +1,6 @@
 # Neuronal Action Potential Simulator
 
-**Electrophysiology Virtual Lab · Model 0.3.6**
+**Electrophysiology Virtual Lab · Release 0.3.7 · Model 0.3.6**
 
 An interactive, browser-based laboratory for exploring neuronal excitability and the ionic mechanisms of action potential generation. Designed for teaching physiology in the health and life sciences, it combines a conductance-based neuronal model with synchronized electrophysiological recordings and animated membrane transport.
 
@@ -51,4 +51,13 @@ Part of the Electrophysiology Virtual Lab. Feedback and reproducible issue repor
 
 ## License
 
-Original project software and written documentation are released under the [MIT License](LICENSE). Project artwork, including original and adapted illustrations and their embedded SVG counterparts, is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/). Images are obtained from [BioDraws.com](https://biodraws.com/). Third-party materials retain their respective licenses. See [ATTRIBUTION.md](ATTRIBUTION.md) for the distinction between software and artwork, required credits, and modifications.
+- Original software: [PolyForm Noncommercial 1.0.0](LICENSE).
+- Original documentation and independently authored original illustrations: [CC BY-NC-SA 4.0](LICENSE-CONTENT.md).
+- The original BioDraws illustrations and all derivatives (including NaV/Kv artwork and their embedded counterparts) remain CC BY-SA 4.0. This exception also applies to those components when reproduced in screenshots. No NonCommercial restriction is imposed on those components.
+
+See [ATTRIBUTION.md](ATTRIBUTION.md) for credits and scope. The software is source-available, not OSI open-source. Commercial uses outside the permitted purposes require separate permission. PolyForm expressly permits use by the organizations listed in its terms, including educational institutions and public research organizations.
+
+Prior release v0.3.6 remains available under its original MIT software/documentation and CC BY-SA 4.0 artwork terms. This change does not revoke earlier grants, including for unchanged material obtained under those terms. Historical records and tags are retained as originally published.
+
+This is a licensing-only release; the numerical model remains 0.3.6.
+

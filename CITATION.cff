@@ -6,8 +6,9 @@ authors:
   - family-names: Ramírez-Franco
     given-names: Jorge
     affiliation: Universidad Complutense de Madrid
-version: "0.3.6"
-date-released: 2026-11-28
+version: "0.3.7"
+date-released: 2026-11-29
+license: PolyForm-Noncommercial-1.0.0
 repository-code: "https://github.com/JRamirez-F/neuronal-action-potential"
 abstract: "An interactive conductance-based educational simulator of neuronal excitability, part of the Electrophysiology Virtual Lab."
 keywords:

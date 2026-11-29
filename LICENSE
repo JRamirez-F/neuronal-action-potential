@@ -1,21 +1,11 @@
-MIT License
+PolyForm Noncommercial License 1.0.0
+SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 
-Copyright (c) 2026 Jorge Ramírez-Franco
+Required Notice: Copyright (c) 2026 Jorge Ramírez-Franco (https://github.com/JRamirez-F/neuronal-action-potential)
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+The original project software in release v0.3.7 is offered under the unmodified PolyForm Noncommercial License 1.0.0, incorporated here by reference. The full, authoritative license terms are at:
+https://polyformproject.org/licenses/noncommercial/1.0.0
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Original project code (HTML/CSS/JavaScript, Python and validation scripts) is licensed under PolyForm Noncommercial 1.0.0 to the extent the licensor holds the relevant rights. Original written documentation and independently authored original illustrations are separately licensed under CC BY-NC-SA 4.0; third-party material and derivatives retain their applicable licenses. See ATTRIBUTION.md and LICENSE-CONTENT.md.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Prior release v0.3.6 remains available under its original MIT software/documentation and CC BY-SA 4.0 artwork terms. This change does not revoke earlier grants, including for unchanged material obtained under those terms. Historical records and tags are retained as originally published.
